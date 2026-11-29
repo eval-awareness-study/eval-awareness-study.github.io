@@ -122,6 +122,7 @@
 .gf-read { font: 14px/1.55 ui-sans-serif, system-ui, sans-serif; padding-left: 20px; }
 .gf-read li { margin-bottom: 7px; }
 .gf-sealed { font: 14px/1.5 ui-sans-serif, system-ui, sans-serif; background: #e9e6f2; border-left: 4px solid #8d7fbd; padding: 6px 10px; }
+.gf-dated { font: 14px/1.5 ui-sans-serif, system-ui, sans-serif; background: #f3efe3; border-left: 4px solid #b89a4c; padding: 6px 10px; max-width: 1000px; }
 .gf-t td.number { white-space: nowrap; }
 .gf-t .sub { white-space: nowrap; }
 /* figures */
