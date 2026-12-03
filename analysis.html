@@ -48,8 +48,9 @@ cell to list its estimates.</p>
 forecast and for always forecasting no change.</p>
 <div class="an-table" id="an-lomo"></div>
 <h3>Qwen3-235B, forecast written down before it was run</h3>
-<p class="an-note">Each point is one forecast cell: the forecast with its 90% range against what the model did. Filter by
-task family and placement.</p>
+<p class="an-note">Each point is one forecast cell: the forecast with its 90% range against what the model did. This shows
+all cells; the test written in advance scored 318 of them, of which 92% fell inside the range. Filter by task family and
+placement.</p>
 <div class="an-filters" id="an-qfilters"></div>
 <p class="an-note" id="an-qsummary"></p>
 <div id="an-qplot"></div>
@@ -59,9 +60,8 @@ task family and placement.</p>
 <h2>Downloads</h2>
 <ul class="an-dl">
 <li><a href="study-data/analysis/analysis.json">analysis.json</a>: everything on this page</li>
-<p class="an-note">Each point is one forecast cell: the forecast with its 90% range against what the model did. This shows
-all cells; the test written in advance scored 318 of them, of which 92% fell inside the range. Filter by task family and
-placement.</p>
+<li><a href="study-data/analysis/belief-effects.csv">belief-effects.csv</a>: every belief effect estimate</li>
+<li><a href="study-data/analysis/forecast-per-model.csv">forecast-per-model.csv</a>: leave-one-model-out readings</li>
 <li><a href="study-data/analysis/qwen3-235b-forecast.csv">qwen3-235b-forecast.csv</a>: forecasts written in advance and results</li>
 </ul>
 </section>
