@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="545.9714pt" height="156.15256pt" viewBox="0 0 545.9714 156.15256" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T17:52:54.143414</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 156.15256 
+L 545.9714 156.15256 
+L 545.9714 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <!-- $\mathrm{forecast} \;=\; \frac{1}{2}\,\bar{\Delta} \;+\; \frac{1}{2}\,[\,\sigma(\mathrm{logit}\,p + \bar{y}) - p\,]$ -->
+    <g style="fill: #141414" transform="translate(38.595 26.21728)">
+     <text>
+      <tspan x="0" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">f</tspan>
+      <tspan x="6.688965" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">o</tspan>
+      <tspan x="18.313477" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">r</tspan>
+      <tspan x="26.125" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">e</tspan>
+      <tspan x="37.814453" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">c</tspan>
+      <tspan x="48.260742" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">a</tspan>
+      <tspan x="59.903809" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">s</tspan>
+      <tspan x="69.802734" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">t</tspan>
+      <tspan x="86.095337" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">=</tspan>
+      <tspan x="124.779799" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">Δ</tspan>
+      <tspan x="137.529189" y="-3.84375" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">̄</tspan>
+      <tspan x="146.620253" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">+</tspan>
+      <tspan x="185.304715" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">[</tspan>
+      <tspan x="207.844083" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">(</tspan>
+      <tspan x="215.256681" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">l</tspan>
+      <tspan x="220.53549" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">o</tspan>
+      <tspan x="232.160001" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">g</tspan>
+      <tspan x="244.220548" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">i</tspan>
+      <tspan x="249.499357" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">t</tspan>
+      <tspan x="275.796049" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">+</tspan>
+      <tspan x="306.661772" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">)</tspan>
+      <tspan x="306.728667" y="-0.390625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">̄</tspan>
+      <tspan x="317.77603" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">−</tspan>
+      <tspan x="352.542937" y="-0.40625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">]</tspan>
+      <tspan x="112.045655" y="-6.9375" style="font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #141414">1</tspan>
+      <tspan x="112.045655" y="6.501562" style="font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #141414">2</tspan>
+      <tspan x="172.570571" y="-6.9375" style="font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #141414">1</tspan>
+      <tspan x="172.570571" y="6.501562" style="font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #141414">2</tspan>
+      <tspan x="195.802091" y="-0.40625" style="font-style: oblique; font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">σ</tspan>
+      <tspan x="260.033842" y="-0.40625" style="font-style: oblique; font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">p</tspan>
+      <tspan x="295.417631" y="-0.40625" style="font-style: oblique; font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">y</tspan>
+      <tspan x="337.397612" y="-0.40625" style="font-style: oblique; font-size: 19px; font-family: 'DejaVu Sans'; fill: #141414">p</tspan>
+     </text>
+     <rect x="112.045655" y="-5.5625" width="8.461865" height="1.1875"/>
+     <rect x="172.570571" y="-5.5625" width="8.461865" height="1.1875"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $\bar{\Delta}$ -->
+    <g style="fill: #800020" transform="translate(3.6 57.20271)">
+     <text>
+      <tspan x="0" y="-0.421875" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #800020">Δ</tspan>
+      <tspan x="8.059631" y="-2.6875" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #800020">̄</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="74.4939" y="55.954741" transform="rotate(-0 74.4939 55.954741)">the other models’ average change for this belief, task, placement and length</text>
+   </g>
+   <g id="text_4">
+    <!-- $p$ -->
+    <g style="fill: #800020" transform="translate(3.6 78.67003)">
+     <text>
+      <tspan x="0" y="-0" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #800020">p</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="74.4939" y="78.359952" transform="rotate(-0 74.4939 78.359952)">the new model’s own rate on the task before any belief is added</text>
+   </g>
+   <g id="text_6">
+    <!-- $\bar{y}$ -->
+    <g style="fill: #800020" transform="translate(3.6 101.01235)">
+     <text>
+      <tspan x="7.77124" y="-0.6875" style="font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #800020">̄</tspan>
+      <tspan x="0" y="-0.6875" style="font-style: oblique; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #800020">y</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="74.4939" y="100.639381" transform="rotate(-0 74.4939 100.639381)">the other models’ average change on the log-odds scale; σ turns it back into a rate</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="3.6" y="123.44842" transform="rotate(-0 3.6 123.44842)">why both</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'Lato'; fill: #141414" transform="translate(74.4939 116.84717)">the first term copies the other models; the second starts from p, so a model near 0% or 100%</text>
+    <text style="font-size: 11.5px; font-family: 'Lato'; fill: #141414" transform="translate(74.4939 128.92217)">cannot be forecast past the limit. The forecast is halfway between them.</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="3.6" y="150.11506" transform="rotate(-0 3.6 150.11506)">90% range</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="74.4939" y="149.55131" transform="rotate(-0 74.4939 149.55131)">the forecast plus the spread of past forecast errors on that task</text>
+   </g>
+  </g>
+ </g>
+</svg>

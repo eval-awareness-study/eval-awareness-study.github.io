@@ -1,0 +1,27 @@
+/* Analysis explorer (analysis.html); builds on study.css and grid-full.css. */
+.an .an-note { font: 14px/1.5 ui-sans-serif, system-ui, sans-serif; color: var(--muted); max-width: 1040px; }
+.an-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); gap: 22px; }
+.an-card { margin: 0; border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: #fff; }
+.an-card figcaption { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px;
+  font: 14px/1.45 ui-sans-serif, system-ui, sans-serif; }
+.an-card .an-sec { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--teal); font-weight: 700; }
+.an-card .an-read { color: var(--muted); }
+.an-card img { width: 100%; height: auto; display: block; }
+.an-filters { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 10px 0;
+  font: 14px ui-sans-serif, system-ui, sans-serif; }
+.an-filters select, .an-filters button { font: 14px ui-sans-serif, system-ui, sans-serif; padding: 4px 6px; margin-left: 4px; }
+.an-heat, .an-table { overflow-x: auto; margin: 8px 0 14px; }
+.an table { border-collapse: collapse; font: 13px/1.35 ui-sans-serif, system-ui, sans-serif; }
+.an th, .an td { padding: 4px 8px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.an thead th { cursor: pointer; position: sticky; top: 0; background: #fff; }
+.an-hm td { text-align: center; min-width: 46px; cursor: pointer; border: 1px solid #fff; }
+.an-hm td.an-mean { font-weight: 700; cursor: default; }
+.an-hm tr.an-grp td { background: none; text-align: left; font-weight: 700; color: var(--muted); cursor: default;
+  padding-top: 10px; }
+.an-ci { color: var(--muted); font-size: 12px; }
+.an-miss { font-weight: 700; text-decoration: underline; }
+.an-plot { width: 100%; max-width: 620px; font: 11px ui-sans-serif, system-ui, sans-serif; fill: var(--ink); }
+.an-plot .an-grid { stroke: var(--line); }
+.an-plot .an-diag { stroke: #b8b2ab; stroke-width: 2; }
+.an-plot .an-axis { font-size: 12px; }
+.an-dl { font: 15px/1.8 ui-sans-serif, system-ui, sans-serif; }
