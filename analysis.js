@@ -69,7 +69,7 @@
     draw();
   }
 
-  fetch(DATA).then((r) => r.json()).then((data) => {
+  fetch(DATA, { cache: "no-cache" }).then((r) => r.json()).then((data) => {
     effects(data.effects);
     lomo(data.per_model);
     qwen(data.qwen);
