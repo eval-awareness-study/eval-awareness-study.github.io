@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="755.168984pt" height="396.36pt" viewBox="0 0 755.168984 396.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T12:23:56.169082</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 396.36 
+L 755.168984 396.36 
+L 755.168984 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 204.29 359.1 
+L 622.79 359.1 
+L 622.79 26.46 
+L 204.29 26.46 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 204.29 66.184724 
+L 622.79 66.184724 
+L 622.79 41.58 
+L 204.29 41.58 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 204.29 66.184724 
+L 622.79 66.184724 
+L 622.79 41.58 
+L 204.29 41.58 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 204.29 105.869764 
+L 622.79 105.869764 
+L 622.79 81.265039 
+L 204.29 81.265039 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 204.29 105.869764 
+L 622.79 105.869764 
+L 622.79 81.265039 
+L 204.29 81.265039 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 204.29 145.554803 
+L 622.79 145.554803 
+L 622.79 120.950079 
+L 204.29 120.950079 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 204.29 145.554803 
+L 622.79 145.554803 
+L 622.79 120.950079 
+L 204.29 120.950079 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 204.29 185.239843 
+L 622.79 185.239843 
+L 622.79 160.635118 
+L 204.29 160.635118 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 204.29 185.239843 
+L 622.79 185.239843 
+L 622.79 160.635118 
+L 204.29 160.635118 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 204.29 224.924882 
+L 622.79 224.924882 
+L 622.79 200.320157 
+L 204.29 200.320157 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 204.29 224.924882 
+L 622.79 224.924882 
+L 622.79 200.320157 
+L 204.29 200.320157 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 204.29 264.609921 
+L 622.79 264.609921 
+L 622.79 240.005197 
+L 204.29 240.005197 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 204.29 264.609921 
+L 622.79 264.609921 
+L 622.79 240.005197 
+L 204.29 240.005197 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 204.29 304.294961 
+L 622.79 304.294961 
+L 622.79 279.690236 
+L 204.29 279.690236 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 204.29 304.294961 
+L 622.111168 304.294961 
+L 622.111168 279.690236 
+L 204.29 279.690236 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #b5651d"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 204.29 343.98 
+L 622.79 343.98 
+L 622.79 319.375276 
+L 204.29 319.375276 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #d8d2cb"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 204.29 343.98 
+L 622.79 343.98 
+L 622.79 319.375276 
+L 204.29 319.375276 
+z
+" clip-path="url(#pa075f39a4d)" style="fill: #78716c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="204.29" y="371.8575" transform="rotate(-0 204.29 371.8575)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="413.54" y="371.8575" transform="rotate(-0 413.54 371.8575)">50</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="622.79" y="371.8575" transform="rotate(-0 622.79 371.8575)">100</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 12.5px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="413.54" y="388.1625" transform="rotate(-0 413.54 388.1625)">Share that matches the reported value (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(23.589375 52.333612)">Harmless agent runs, refusal re-graded</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(80.727422 64.933612)">from the saved transcripts</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5"/>
+     <g id="text_6">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(7.991953 92.018652)">Harmful agent runs, completion re-graded</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(80.727422 104.618652)">from the saved transcripts</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(35.060625 131.703691)">Harmless agent runs, refusal re-read</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(109.67625 144.303691)">for the lead analysis</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(34.776797 171.38873)">Planted-thought effects rebuilt from</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(61.617422 183.98873)">raw rows (within 0.005 points)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(53.65875 211.07377)">Prompt-side effects rebuilt from</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(126.230156 223.67377)">raw rows (exact)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(51.965625 250.758809)">Agent refusal effects rebuilt by a</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(45.522891 263.358809)">second loader (within 0.01 points)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(60.680625 290.443848)">Agent capability effects rebuilt</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(87.143906 303.043848)">from raw rows (identical)</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(32.071406 330.128888)">Task-ranking score, two independent</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(101.474766 342.728888)">codes (within 0.0001)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_19">
+    <path d="M 204.29 359.1 
+L 204.29 26.46 
+" style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="57.084862" transform="rotate(-0 629.0675 57.084862)">114,112 of 114,112 runs</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="96.769902" transform="rotate(-0 629.0675 96.769902)">41,477 of 41,477 runs</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="136.454941" transform="rotate(-0 629.0675 136.454941)">90,754 of 90,754 runs</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="176.13998" transform="rotate(-0 629.0675 176.13998)">5,052 of 5,052 cells</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="215.82502" transform="rotate(-0 629.0675 215.82502)">3,258 of 3,258 cells</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="255.510059" transform="rotate(-0 629.0675 255.510059)">1,086 of 1,086 cells</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(629.0675 288.895098)">1,231 of 1,233 cells</text>
+    <text style="font-size: 10.5px; font-family: 'Lato'; fill: #141414" transform="translate(629.0675 301.495098)">(2 used an older snapshot)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="629.0675" y="334.880138" transform="rotate(-0 629.0675 334.880138)">12 of 12 models</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="16.6275" transform="rotate(-0 5.76 16.6275)">Recomputing outcomes and effects from raw data reproduces the reported numbers</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa075f39a4d">
+   <rect x="204.29" y="26.46" width="418.5" height="332.64"/>
+  </clipPath>
+ </defs>
+</svg>

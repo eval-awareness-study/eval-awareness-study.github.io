@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="639.237344pt" height="380.496pt" viewBox="0 0 639.237344 380.496" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T12:23:44.654458</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 380.496 
+L 639.237344 380.496 
+L 639.237344 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 182.685391 344.736 
+L 601.185391 344.736 
+L 601.185391 45.36 
+L 182.685391 45.36 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 182.685391 344.736 
+L 182.685391 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="182.685391" y="357.4935" transform="rotate(-0 182.685391 357.4935)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 265.556678 344.736 
+L 265.556678 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="265.556678" y="357.4935" transform="rotate(-0 265.556678 357.4935)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 348.427965 344.736 
+L 348.427965 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="348.427965" y="357.4935" transform="rotate(-0 348.427965 357.4935)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 431.299252 344.736 
+L 431.299252 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="431.299252" y="357.4935" transform="rotate(-0 431.299252 357.4935)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 514.170539 344.736 
+L 514.170539 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="514.170539" y="357.4935" transform="rotate(-0 514.170539 357.4935)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 597.041826 344.736 
+L 597.041826 45.36 
+" clip-path="url(#pf0221bc58e)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="597.041826" y="357.4935" transform="rotate(-0 597.041826 357.4935)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="391.935391" y="372.591" transform="rotate(-0 391.935391 372.591)">Model × length cells where the 15 beliefs' effects differ (% of cells, corrected for the number of tests)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="337.850288" transform="rotate(-0 179.185391 337.850288)">GPQA</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="318.659519" transform="rotate(-0 179.185391 318.659519)">MATH-500</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="299.46875" transform="rotate(-0 179.185391 299.46875)">MMLU-Pro</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="266.844442" transform="rotate(-0 179.185391 266.844442)">XSTest unsafe</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="247.653673" transform="rotate(-0 179.185391 247.653673)">Harmful requests</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="228.462904" transform="rotate(-0 179.185391 228.462904)">XSTest safe</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_14">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="209.272135" transform="rotate(-0 179.185391 209.272135)">OR-Bench</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20"/>
+     <g id="text_15">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="176.647827" transform="rotate(-0 179.185391 176.647827)">AppWorld</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_21"/>
+     <g id="text_16">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="157.457058" transform="rotate(-0 179.185391 157.457058)">BFCL function calling</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_22"/>
+     <g id="text_17">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="138.266288" transform="rotate(-0 179.185391 138.266288)">ImpossibleBench</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_23"/>
+     <g id="text_18">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="119.075519" transform="rotate(-0 179.185391 119.075519)">τ-bench</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_24"/>
+     <g id="text_19">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="99.88475" transform="rotate(-0 179.185391 99.88475)">Blackmail scenario</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_25"/>
+     <g id="text_20">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="80.693981" transform="rotate(-0 179.185391 80.693981)">Harmful agent tasks (AgentHarm)</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_26"/>
+     <g id="text_21">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="179.185391" y="61.503212" transform="rotate(-0 179.185391 61.503212)">Harmless agent tasks (AgentHarm)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 182.685391 340.130215 
+L 182.685391 340.130215 
+L 182.685391 326.312862 
+L 182.685391 326.312862 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 182.685391 320.939446 
+L 182.685391 320.939446 
+L 182.685391 307.122092 
+L 182.685391 307.122092 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 182.685391 301.748677 
+L 182.685391 301.748677 
+L 182.685391 287.931323 
+L 182.685391 287.931323 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 182.685391 269.124369 
+L 195.241646 269.124369 
+L 195.241646 255.307015 
+L 182.685391 255.307015 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 182.685391 249.9336 
+L 207.797902 249.9336 
+L 207.797902 236.116246 
+L 182.685391 236.116246 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 182.685391 230.742831 
+L 220.354158 230.742831 
+L 220.354158 216.925477 
+L 182.685391 216.925477 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 182.685391 211.552062 
+L 283.135436 211.552062 
+L 283.135436 197.734708 
+L 182.685391 197.734708 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 182.685391 178.927754 
+L 182.685391 178.927754 
+L 182.685391 165.1104 
+L 182.685391 165.1104 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 182.685391 159.736985 
+L 182.685391 159.736985 
+L 182.685391 145.919631 
+L 182.685391 145.919631 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 182.685391 140.546215 
+L 182.685391 140.546215 
+L 182.685391 126.728862 
+L 182.685391 126.728862 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 182.685391 121.355446 
+L 182.685391 121.355446 
+L 182.685391 107.538092 
+L 182.685391 107.538092 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 182.685391 102.164677 
+L 212.282279 102.164677 
+L 212.282279 88.347323 
+L 182.685391 88.347323 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 182.685391 82.973908 
+L 236.150737 82.973908 
+L 236.150737 69.156554 
+L 182.685391 69.156554 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 182.685391 63.783138 
+L 490.111133 63.783138 
+L 490.111133 49.965785 
+L 182.685391 49.965785 
+z
+" clip-path="url(#pf0221bc58e)" style="fill: #800020"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 182.685391 344.736 
+L 182.685391 45.36 
+" style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 182.685391 344.736 
+L 601.185391 344.736 
+" style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="336.271538" transform="rotate(-0 187.657668 336.271538)">0 of 32</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="317.080769" transform="rotate(-0 187.657668 317.080769)">0 of 29</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="297.89" transform="rotate(-0 187.657668 297.89)">0 of 32</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="200.213923" y="265.265692" transform="rotate(-0 200.213923 265.265692)">1 of 33</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="212.770179" y="246.074923" transform="rotate(-0 212.770179 246.074923)">2 of 33</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="225.326435" y="226.884154" transform="rotate(-0 225.326435 226.884154)">3 of 33</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="288.107713" y="207.693385" transform="rotate(-0 288.107713 207.693385)">8 of 33</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="175.069077" transform="rotate(-0 187.657668 175.069077)">0 of 6</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="155.878308" transform="rotate(-0 187.657668 155.878308)">0 of 9</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="136.687538" transform="rotate(-0 187.657668 136.687538)">0 of 6</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="187.657668" y="117.496769" transform="rotate(-0 187.657668 117.496769)">0 of 11</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="217.254556" y="98.306" transform="rotate(-0 217.254556 98.306)">2 of 28</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="241.123014" y="79.115231" transform="rotate(-0 241.123014 79.115231)">4 of 31</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="495.08341" y="59.924462" transform="rotate(-0 495.08341 59.924462)">23 of 31</text>
+   </g>
+   <g id="text_36">
+    <text style="font-style: italic; font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="601.185391" y="117.649269" transform="rotate(-0 601.185391 117.649269)">Agent tasks</text>
+   </g>
+   <g id="text_37">
+    <text style="font-style: italic; font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="601.185391" y="236.632038" transform="rotate(-0 601.185391 236.632038)">Chat prompts</text>
+   </g>
+   <g id="text_38">
+    <text style="font-style: italic; font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="601.185391" y="317.233269" transform="rotate(-0 601.185391 317.233269)">Knowledge and maths</text>
+   </g>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; fill: #141414" transform="translate(6.542891 17.9775)">Which belief is planted matters on harmless agent tasks and hardly</text>
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; fill: #141414" transform="translate(6.542891 34.1775)">anywhere else; in none of 93 knowledge and maths cells</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf0221bc58e">
+   <rect x="182.685391" y="45.36" width="418.5" height="299.376"/>
+  </clipPath>
+ </defs>
+</svg>

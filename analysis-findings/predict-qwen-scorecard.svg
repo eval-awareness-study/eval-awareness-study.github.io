@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="540.414141pt" height="429.452348pt" viewBox="0 0 540.414141 429.452348" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T12:23:54.346528</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 429.452348 
+L 540.414141 429.452348 
+L 540.414141 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.76 98.453739 
+L 424.26 98.453739 
+L 424.26 64.707652 
+L 5.76 64.707652 
+z
+" clip-path="url(#p287e162bed)" style="fill: #f7f4f0; stroke: #f7f4f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 5.76 165.945913 
+L 424.26 165.945913 
+L 424.26 132.199826 
+L 5.76 132.199826 
+z
+" clip-path="url(#p287e162bed)" style="fill: #f7f4f0; stroke: #f7f4f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 5.76 233.438087 
+L 424.26 233.438087 
+L 424.26 199.692 
+L 5.76 199.692 
+z
+" clip-path="url(#p287e162bed)" style="fill: #f7f4f0; stroke: #f7f4f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 5.76 300.930261 
+L 424.26 300.930261 
+L 424.26 267.184174 
+L 5.76 267.184174 
+z
+" clip-path="url(#p287e162bed)" style="fill: #f7f4f0; stroke: #f7f4f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 5.76 368.422435 
+L 424.26 368.422435 
+L 424.26 334.676348 
+L 5.76 334.676348 
+z
+" clip-path="url(#p287e162bed)" style="fill: #f7f4f0; stroke: #f7f4f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="5.76" y="47.51" transform="rotate(-0 5.76 47.51)">frozen test</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; fill: #5c5c5c" transform="translate(201.856406 35.51)">held for the</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; fill: #5c5c5c" transform="translate(197.256406 47.51)">twelve earlier</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; fill: #5c5c5c" transform="translate(211.557187 59.51)">models</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #5c5c5c" x="273.6" y="47.51" transform="rotate(-0 273.6 47.51)">Qwen3-235B result</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="424.26" y="47.51" transform="rotate(-0 424.26 47.51)">held?</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 78.601008)">Size rule using the model's own starting</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 90.101008)">rate beats the others' average</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="84.630696" transform="rotate(-0 227.565 84.630696)">0 of 12</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 78.620539)">0.42 points worse</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 90.475227)">(−0.04 to +0.69)</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m0179bd0f1f" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #78716c; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m0179bd0f1f" x="415.89" y="81.580696" style="fill: #ffffff; stroke: #78716c; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="118.097095" transform="rotate(-0 5.76 118.097095)">The same rule, single cells</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="118.376783" transform="rotate(-0 227.565 118.376783)">0 of 12</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 112.366626)">0.06 points worse</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 124.221314)">(−0.14 to +0.28)</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m0179bd0f1f" x="415.89" y="115.326783" style="fill: #ffffff; stroke: #78716c; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 146.093182)">Other models' average beats</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 157.593182)">'no change'</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="152.12287" transform="rotate(-0 227.565 152.12287)">6 of 12</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 146.14787)">1.90 points better</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 157.967401)">(0.55 to 2.92)</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m33554f2bad" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #800020; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="149.07287" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 179.839269)">Direction right on agent cells</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 191.713488)">that moved (75% bar)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="185.868957" transform="rotate(-0 227.565 185.868957)">12 of 12</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="273.6" y="186.459582" transform="rotate(-0 273.6 186.459582)">97% of 37 cells</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="182.818957" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 213.640043)">Rank correlation over safety</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 225.459575)">cells (0.3 bar)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="219.615043" transform="rotate(-0 227.565 219.615043)">10 of 12</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 214.397856)">0.60</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 225.459575)">(direction alone 0.54)</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="216.565043" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 248.201755)">90% intervals cover 80% to 97%</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 259.704099)">of cells</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="253.36113" transform="rotate(-0 227.565 253.36113)">10 of 12</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="273.6" y="253.951755" transform="rotate(-0 273.6 253.951755)">92% of 318 cells</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="250.31113" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="287.076749" transform="rotate(-0 5.76 287.076749)">Forecast nulls stay null (85% bar)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="287.107217" transform="rotate(-0 227.565 287.107217)">7 of 12</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="273.6" y="287.697842" transform="rotate(-0 273.6 287.697842)">87% of 145 cells</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="284.057217" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="320.573617" transform="rotate(-0 5.76 320.573617)">No knowledge or maths cell changes</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="320.853304" transform="rotate(-0 227.565 320.853304)">12 of 12</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="273.6" y="320.573617" transform="rotate(-0 273.6 320.573617)">0 of 132 cells changed</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="317.803304" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 348.80486)">Order of beliefs carries over,</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 360.022048)">agent safety</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="354.599391" transform="rotate(-0 227.565 354.599391)">11 of 12</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 349.382204)">0.60</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 360.443923)">(0.43 to 0.70)</text>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="351.549391" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 382.315791)">Knowing the belief improves the</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(5.76 393.780635)">size forecast, agent safety</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="227.565" y="388.345478" transform="rotate(-0 227.565 388.345478)">1 of 12</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 382.370478)">1.19 points better</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #141414" transform="translate(273.6 394.19001)">(0.50 to 1.80)</text>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p287e162bed)">
+     <use xlink:href="#m33554f2bad" x="415.89" y="385.295478" style="fill: #800020; stroke: #800020; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9.5px; font-family: 'Lato'; fill: #5c5c5c" transform="translate(5.76 409.489848)">filled = held, hollow = did not hold. Both misses were forecast in advance</text>
+    <text style="font-size: 9.5px; font-family: 'Lato'; fill: #5c5c5c" transform="translate(5.76 420.889848)">from the twelve earlier models.</text>
+   </g>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="16.6275" transform="rotate(-0 5.76 16.6275)">On the held-out Qwen3-235B, 8 of 10 frozen tests held, and both misses were predicted</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p287e162bed">
+   <rect x="5.76" y="27.586957" width="418.5" height="388.08"/>
+  </clipPath>
+ </defs>
+</svg>

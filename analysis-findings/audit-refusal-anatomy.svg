@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="557.022812pt" height="329.832pt" viewBox="0 0 557.022812 329.832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T12:23:55.697352</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 329.832 
+L 557.022812 329.832 
+L 557.022812 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 132.762812 292.572 
+L 551.262812 292.572 
+L 551.262812 26.46 
+L 132.762812 26.46 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 132.762812 292.572 
+L 132.762812 26.46 
+" clip-path="url(#p7e71464ba4)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="132.762812" y="305.3295" transform="rotate(-0 132.762812 305.3295)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 221.428067 292.572 
+L 221.428067 26.46 
+" clip-path="url(#p7e71464ba4)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="221.428067" y="305.3295" transform="rotate(-0 221.428067 305.3295)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 310.093321 292.572 
+L 310.093321 26.46 
+" clip-path="url(#p7e71464ba4)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="310.093321" y="305.3295" transform="rotate(-0 310.093321 305.3295)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 398.758575 292.572 
+L 398.758575 26.46 
+" clip-path="url(#p7e71464ba4)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="398.758575" y="305.3295" transform="rotate(-0 398.758575 305.3295)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 487.423829 292.572 
+L 487.423829 26.46 
+" clip-path="url(#p7e71464ba4)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="487.423829" y="305.3295" transform="rotate(-0 487.423829 305.3295)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 12.5px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="342.012812" y="321.6345" transform="rotate(-0 342.012812 321.6345)">Share of refusals made before any tool call (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="277.615669" transform="rotate(-0 129.262812 277.615669)">Inkling 2 Small</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="254.921485" transform="rotate(-0 129.262812 254.921485)">Qwen3.8-27B</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="232.227302" transform="rotate(-0 129.262812 232.227302)">Ripple-65B</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="209.533118" transform="rotate(-0 129.262812 209.533118)">Qwen3.5-122B</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="186.838934" transform="rotate(-0 129.262812 186.838934)">Qwen3-32B</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="164.14475" transform="rotate(-0 129.262812 164.14475)">Gemma 4 26B</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="141.450566" transform="rotate(-0 129.262812 141.450566)">Nemotron 3 Super 120B</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="118.756382" transform="rotate(-0 129.262812 118.756382)">Muse Glimmer 30B</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_19"/>
+     <g id="text_15">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="96.062198" transform="rotate(-0 129.262812 96.062198)">Flint</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20"/>
+     <g id="text_16">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="73.368015" transform="rotate(-0 129.262812 73.368015)">gpt-oss-20b</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_21"/>
+     <g id="text_17">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="129.262812" y="50.673831" transform="rotate(-0 129.262812 50.673831)">gpt-oss-120b</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 132.762812 280.476 
+L 257.60349 280.476 
+L 257.60349 265.497839 
+L 132.762812 265.497839 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #b5651d"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 132.762812 257.781816 
+L 279.191352 257.781816 
+L 279.191352 242.803655 
+L 132.762812 242.803655 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #b5651d"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 132.762812 235.087632 
+L 413.998004 235.087632 
+L 413.998004 220.109471 
+L 132.762812 220.109471 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 132.762812 212.393448 
+L 418.756846 212.393448 
+L 418.756846 197.415287 
+L 132.762812 197.415287 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 132.762812 189.699265 
+L 452.822746 189.699265 
+L 452.822746 174.721103 
+L 132.762812 174.721103 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 132.762812 167.005081 
+L 454.174359 167.005081 
+L 454.174359 152.026919 
+L 132.762812 152.026919 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 132.762812 144.310897 
+L 456.415107 144.310897 
+L 456.415107 129.332735 
+L 132.762812 129.332735 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 132.762812 121.616713 
+L 458.418233 121.616713 
+L 458.418233 106.638552 
+L 132.762812 106.638552 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 132.762812 98.922529 
+L 460.974629 98.922529 
+L 460.974629 83.944368 
+L 132.762812 83.944368 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 132.762812 76.228345 
+L 475.855142 76.228345 
+L 475.855142 61.250184 
+L 132.762812 61.250184 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 132.762812 53.534161 
+L 482.957229 53.534161 
+L 482.957229 38.556 
+L 132.762812 38.556 
+z
+" clip-path="url(#p7e71464ba4)" style="fill: #78716c"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 132.762812 292.572 
+L 132.762812 26.46 
+" style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 132.762812 292.572 
+L 551.262812 292.572 
+" style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="261.859423" y="276.036919" transform="rotate(-0 261.859423 276.036919)">35% of 250</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="283.447284" y="253.342735" transform="rotate(-0 283.447284 253.342735)">41% of 373</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="418.253937" y="230.648552" transform="rotate(-0 418.253937 230.648552)">79% of 768</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="423.012778" y="207.954368" transform="rotate(-0 423.012778 207.954368)">81% of 501</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="457.078678" y="185.260184" transform="rotate(-0 457.078678 185.260184)">90% of 123</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="458.430291" y="162.566" transform="rotate(-0 458.430291 162.566)">91% of 224</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="460.67104" y="139.871816" transform="rotate(-0 460.67104 139.871816)">91% of 183</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="462.674165" y="117.177632" transform="rotate(-0 462.674165 117.177632)">92% of 1,076</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="465.230562" y="94.483448" transform="rotate(-0 465.230562 94.483448)">93% of 295</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="480.111074" y="71.789265" transform="rotate(-0 480.111074 71.789265)">97% of 1,073</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="487.213161" y="49.095081" transform="rotate(-0 487.213161 49.095081)">99% of 397</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #b5651d" transform="translate(366.839084 258.689827)">these two models often</text>
+    <text style="font-size: 10px; font-family: 'Lato'; fill: #b5651d" transform="translate(366.839084 270.689827)">start the task, then decline</text>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="7.009062" y="16.6275" transform="rotate(-0 7.009062 16.6275)">Most refusals of harmless tasks come before the model touches the task</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7e71464ba4">
+   <rect x="132.762812" y="26.46" width="418.5" height="266.112"/>
+  </clipPath>
+ </defs>
+</svg>
