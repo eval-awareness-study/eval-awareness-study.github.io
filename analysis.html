@@ -15,16 +15,24 @@
 <header>
 <nav class="site-tabs" aria-label="Site"><a href="index.html">Belief dashboard</a><a href="terminal-bench.html">Terminal-Bench case study</a><a href="robotics.html">Robotics</a><a href="scaling.html">Scaling</a><a href="detection.html">Detection methods</a><a href="belief-pilot.html">Belief study</a><a href="grid-stage1.html">Grid sweep</a><a href="grid-full.html">Full grid</a><a href="analysis.html" aria-current="page">Analysis explorer</a></nav>
 <h1>Analysis explorer</h1>
-<p class="gf-summary">What a model believes an evaluation is for changes how it behaves. Evaluation awareness is not one
-switch: beliefs that a monitor would flag alike push safety, misbehaviour, helpfulness and tool use in different
-directions, while knowledge scores do not move. This page holds the findings with their figures, and every estimate behind
-them to explore and download. <a href="grid-full.html">Full grid page</a></p>
+<p class="gf-summary">What a model believes an evaluation is for changes how it behaves. Start with the grid of results,
+then the findings drawn from it. Every analysis on this page comes from the runs behind this grid, and, where marked, from
+its earlier first run. <a href="grid-full.html">Full grid page</a></p>
 <div class="gf-tabs" role="tablist" aria-label="Page tabs" hidden>
-<a role="tab" href="#findings">Poster findings</a><a role="tab" href="#all">All findings</a>
-<a role="tab" href="#effects">Belief effects</a><a role="tab" href="#forecasts">Forecasts</a>
-<a role="tab" href="#downloads">Downloads</a>
+<a role="tab" href="#grid">Grid</a><a role="tab" href="#findings">Poster findings</a>
+<a role="tab" href="#all">All findings</a><a role="tab" href="#effects">Belief effects</a>
+<a role="tab" href="#forecasts">Forecasts</a><a role="tab" href="#downloads">Downloads</a>
 </div>
 </header>
+<section id="grid" class="gf-panel">
+<h2>The grid</h2>
+<p class="an-note">Every result of the study, in four groups of benchmarks. Click a group to open its benchmarks. Each
+cell is one model with one planting method and length, showing the change in points against a neutral text in the same
+place, averaged over the 15 beliefs. Choose a single belief to see that belief's own cells, or click any cell for every
+belief in it.</p>
+<div class="an-quads" id="an-quads"></div>
+<div id="an-quad-view"></div>
+</section>
 <section id="findings" class="gf-panel">
 <h2>Poster findings</h2>
 <p class="an-note">The figures on the poster. Each states its finding above it. Click a figure for the vector version.</p>

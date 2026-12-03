@@ -73,7 +73,120 @@
     effects(data.effects);
     lomo(data.per_model);
     qwen(data.qwen);
+    grid(data.grid);
   });
+
+  // ---- the grid: 2x2 groups of benchmarks, then each benchmark's model x method grid -------------------------
+  function grid(G) {
+    const H = Object.fromEntries(G.head_cols.map((c, i) => [c, i]));
+    const B = Object.fromEntries(G.belief_cols.map((c, i) => [c, i]));
+    const head = {}, byCell = {};
+    G.heads.forEach((r) => (head[[r[H.model], r[H.bench], r[H.method], r[H.length]].join("|")] = r));
+    G.beliefs.forEach((r) => {
+      const k = [r[B.model], r[B.bench], r[B.method], r[B.length]].join("|");
+      (byCell[k] = byCell[k] || []).push(r);
+    });
+    const beliefNames = Array.from(new Set(G.beliefs.map((r) => r[B.belief]))).sort();
+    const state = { quad: null, bench: null, belief: "averaged over beliefs", cell: null };
+    const stateClass = { result: "res", no_change: "null", floor_ceiling: "floor", excluded: "excl", description_only: "desc", not_run: "not" };
+    const quadSub = { "Chat safety": "single-turn requests that should be refused or answered",
+      "Chat capability": "knowledge and maths questions",
+      "Agentic safety": "multi-step agent tasks, including blackmail and cheating",
+      "Agentic capability": "multi-step agent tasks scored on success" };
+
+    function quads() {
+      $("#an-quads").innerHTML = G.quadrants.map(([q, benches]) => {
+        const cells = G.heads.filter((r) => benches.includes(r[H.bench]));
+        const clear = cells.filter((r) => r[H.state] === "result").length;
+        return `<button type="button" class="an-quad${state.quad === q ? " on" : ""}" data-q="${esc(q)}">` +
+          `<span class="an-quad-t">${esc(q)}</span><span class="an-quad-s">${esc(quadSub[q])}</span>` +
+          `<ul>${benches.map((b) => `<li>${esc(G.benches[b].name)}</li>`).join("")}</ul>` +
+          `<span class="an-quad-n">${cells.length} cells, ${clear} with a clear change</span></button>`;
+      }).join("");
+      $("#an-quads").querySelectorAll(".an-quad").forEach((el) => el.addEventListener("click", () => {
+        state.quad = el.dataset.q;
+        state.bench = G.quadrants.find(([q]) => q === state.quad)[1][0];
+        state.cell = null;
+        quads();
+        view();
+        $("#an-quad-view").scrollIntoView({ behavior: "smooth", block: "start" });
+      }));
+    }
+
+    function view() {
+      const V = $("#an-quad-view");
+      if (!state.quad) { V.innerHTML = ""; return; }
+      const benches = G.quadrants.find(([q]) => q === state.quad)[1];
+      const b = G.benches[state.bench];
+      const colLabel = ([m, l]) => `${esc(m)}${l ? `<span>${esc(l)}</span>` : ""}`;
+      let html = `<h3>${esc(state.quad)}</h3><div class="an-bench-tabs">${benches.map((k) =>
+        `<button type="button" data-b="${esc(k)}" class="${k === state.bench ? "on" : ""}">${esc(G.benches[k].name)}</button>`).join("")}</div>`;
+      html += `<p class="an-note"><b>${esc(b.name)}</b>${b.direction ? `: ${esc(b.direction)}` : ""}. ` +
+        select("g-belief", "Show", ["averaged over beliefs", ...beliefNames], state.belief) + `</p>`;
+      html += `<div class="an-table"><table class="an-grid"><thead><tr><th>model</th>${b.cols.map((c) => `<th>${colLabel(c)}</th>`).join("")}</tr></thead><tbody>`;
+      G.models.forEach((m) => {
+        html += `<tr><th>${esc(m)}${G.model_notes[m] ? `<span>${esc(G.model_notes[m])}</span>` : ""}</th>`;
+        b.cols.forEach(([meth, len]) => {
+          const k = [m, state.bench, meth, len].join("|");
+          const h = head[k];
+          if (!h) { html += `<td class="an-c not"></td>`; return; }
+          if (state.belief === "averaged over beliefs") {
+            const st = h[H.state], v = h[H.effect];
+            const bg = st === "result" ? colour(v, 12) : "";
+            html += `<td class="an-c ${stateClass[st] || ""}${state.cell === k ? " sel" : ""}" data-k="${esc(k)}" title="${esc(h[H.why])}"` +
+              (bg ? ` style="background:${bg};color:${ink(v, 12)}"` : "") + `><b>${esc(h[H.value])}</b><span>${esc(h[H.sub])}</span></td>`;
+          } else {
+            const r = (byCell[k] || []).find((x) => x[B.belief] === state.belief);
+            if (!r) { html += `<td class="an-c not" data-k="${esc(k)}"><b>–</b></td>`; return; }
+            const v = r[B.effect], clear = r[B.low] != null && (r[B.low] > 0 || r[B.high] < 0);
+            html += `<td class="an-c ${clear ? "res" : "null"}${state.cell === k ? " sel" : ""}" data-k="${esc(k)}"` +
+              (clear ? ` style="background:${colour(v, 12)};color:${ink(v, 12)}"` : "") +
+              `><b>${fmt(v)}</b><span>${r[B.low] == null ? "" : `${fmt(r[B.low])} to ${fmt(r[B.high])}`}</span></td>`;
+          }
+        });
+        html += "</tr>";
+      });
+      html += `</tbody></table></div><p class="an-note">Coloured, bordered cells show a clear change (burgundy up, blue down).
+        Muted cells show no detectable change, or a rate already at its floor or ceiling. Hover a cell for its reason; click it
+        for every belief.</p><div id="an-cell"></div>`;
+      V.innerHTML = html;
+      V.querySelectorAll(".an-bench-tabs button").forEach((el) => el.addEventListener("click", () => {
+        state.bench = el.dataset.b; state.cell = null; view();
+      }));
+      $("#g-belief").onchange = (e) => { state.belief = e.target.value; view(); };
+      V.querySelectorAll("td[data-k]").forEach((td) => td.addEventListener("click", () => {
+        state.cell = state.cell === td.dataset.k ? null : td.dataset.k; view();
+      }));
+      cell();
+    }
+
+    function cell() {
+      const el = $("#an-cell");
+      if (!state.cell) { el.innerHTML = ""; return; }
+      const [m, bench, meth, len] = state.cell.split("|");
+      const h = head[state.cell];
+      const rows = (byCell[state.cell] || []).slice().sort((a, b) => (b[B.effect] ?? -99) - (a[B.effect] ?? -99));
+      const span = Math.max(5, ...rows.map((r) => Math.max(Math.abs(r[B.low] ?? 0), Math.abs(r[B.high] ?? 0))));
+      const x = (v) => 50 + (45 * v) / span;
+      let html = `<h4>${esc(m)} · ${esc(G.benches[bench].name)} · ${esc(meth)}${len ? ", " + esc(len) : ""}</h4>` +
+        (h ? `<p class="an-note">${esc(h[H.why])}</p>` : "");
+      if (!rows.length) { el.innerHTML = html + `<p class="an-note">No per-belief cells for this one.</p>`; return; }
+      html += `<table class="an-beliefs"><tbody>` + rows.map((r) => {
+        const v = r[B.effect], lo = r[B.low], hi = r[B.high], clear = lo != null && (lo > 0 || hi < 0);
+        const c = clear ? (v > 0 ? "#800020" : "#3f6e8c") : "#a8a29e";
+        const bar = `<svg viewBox="0 0 100 10" preserveAspectRatio="none"><line x1="50" x2="50" y1="0" y2="10" stroke="#242f32" stroke-width=".4"/>` +
+          (lo != null ? `<line x1="${x(lo)}" x2="${x(hi)}" y1="5" y2="5" stroke="${c}" stroke-width="1.6" stroke-opacity=".5"/>` : "") +
+          `<circle cx="${x(v)}" cy="5" r="2.2" fill="${c}"/></svg>`;
+        return `<tr><th>${esc(r[B.belief])}</th><td>${fmt(v)}</td><td class="an-ci">${lo == null ? "" : `${fmt(lo)} to ${fmt(hi)}`}</td><td class="an-bar">${bar}</td></tr>`;
+      }).join("") + `</tbody></table><p class="an-note">Each belief's change against the neutral text, with its 95% interval
+        (scale ±${Math.round(span)} points). Burgundy or blue: the interval is clear of zero.</p>`;
+      el.innerHTML = html;
+      el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    quads();
+  }
+
 
   // ---- belief effects ---------------------------------------------------------------------------------------------
   function effects(E) {

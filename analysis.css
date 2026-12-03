@@ -27,3 +27,36 @@
 .an-plot .an-diag { stroke: #b8b2ab; stroke-width: 2; }
 .an-plot .an-axis { font-size: 12px; }
 .an-dl { font: 15px/1.8 ui-sans-serif, system-ui, sans-serif; }
+/* Grid tab: 2x2 benchmark groups, then the model x method grid */
+.an-quads { display: grid; grid-template-columns: repeat(2, minmax(280px, 1fr)); gap: 14px; max-width: 1100px; }
+.an-quad { text-align: left; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 14px 16px;
+  cursor: pointer; font: 14px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--ink); display: flex;
+  flex-direction: column; gap: 4px; }
+.an-quad:hover, .an-quad.on { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal) inset; }
+.an-quad-t { font-weight: 700; font-size: 18px; color: var(--teal); }
+.an-quad-s, .an-quad-n { color: var(--muted); font-size: 13px; }
+.an-quad ul { margin: 4px 0; padding-left: 18px; }
+.an-bench-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.an-bench-tabs button { font: 600 13px ui-sans-serif, system-ui, sans-serif; padding: 6px 12px; border: 1px solid var(--line);
+  border-radius: 16px; background: #fff; color: var(--teal); cursor: pointer; }
+.an-bench-tabs button.on { background: var(--teal); color: #fff; border-color: var(--teal); }
+.an-grid th span, .an-grid td span { display: block; font-weight: 400; font-size: 11px; color: inherit; opacity: .8; }
+.an-grid thead th { white-space: normal; min-width: 84px; vertical-align: bottom; font-size: 12px; }
+.an-grid tbody th { font-size: 13px; }
+.an-grid tbody th span { color: var(--muted); max-width: 170px; white-space: normal; }
+.an-c { text-align: center; min-width: 84px; cursor: pointer; border: 1px solid #fff; }
+.an-c b { font-size: 13px; }
+.an-c.res { outline: 1.5px solid #242f32; outline-offset: -2px; }
+.an-c.null, .an-c.floor { color: var(--muted); background: #f7f5f2; }
+.an-c.floor { background: repeating-linear-gradient(135deg, #f7f5f2 0 6px, #efebe6 6px 8px); }
+.an-c.not { background: repeating-linear-gradient(135deg, #fff 0 6px, #f1f1f1 6px 8px); color: var(--muted); }
+.an-c.excl, .an-c.desc { background: #fbf3f4; color: var(--muted); }
+.an-c.sel { box-shadow: 0 0 0 3px var(--teal) inset; }
+.an-beliefs th { font-weight: 400; }
+.an-beliefs td.an-bar { width: 340px; }
+.an-beliefs svg { width: 340px; height: 14px; display: block; }
+.an .an-note select { width: auto; display: inline-block; margin-left: 6px; font: 14px ui-sans-serif, system-ui, sans-serif;
+  padding: 3px 6px; }
+.an .an-note label { display: inline; }
+.an-beliefs { width: auto; }
+.an-beliefs td, .an-beliefs th { padding: 3px 10px; }
