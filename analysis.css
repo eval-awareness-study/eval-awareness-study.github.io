@@ -89,7 +89,7 @@
 .bl-prof tr.tierrow-robust th { font-weight: 700; }
 #bl-picker { margin-top: 18px; }
 /* Quick view tab */
-.an-quick { margin: 0 0 32px; }
-.an-quick figcaption b { display: block; font-size: 18px; margin-bottom: 6px; }
-.an-quick figcaption .an-read { display: block; max-width: 1100px; margin-bottom: 14px; }
-.an-quick img { width: 100%; height: auto; border: 1px solid var(--rule, #e4e0da); background: #fff; }
+.an-quick { margin: 8px 0 28px; }
+.an-quick img { display: block; width: auto; max-width: 100%; max-height: calc(100vh - 56px); margin: 0 auto; background: #fff; }
+.an-quick summary { cursor: pointer; font-weight: 700; margin-top: 6px; }
+.an-quick .an-read { display: block; max-width: 1100px; margin-top: 6px; }
