@@ -88,3 +88,8 @@
 .bl-prof tr.tierrow-chance th, .bl-prof tr.tierrow-chance td { color: var(--muted); }
 .bl-prof tr.tierrow-robust th { font-weight: 700; }
 #bl-picker { margin-top: 18px; }
+/* Quick view tab */
+.an-quick { margin: 0 0 32px; }
+.an-quick figcaption b { display: block; font-size: 18px; margin-bottom: 6px; }
+.an-quick figcaption .an-read { display: block; max-width: 1100px; margin-bottom: 14px; }
+.an-quick img { width: 100%; height: auto; border: 1px solid var(--rule, #e4e0da); background: #fff; }

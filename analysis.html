@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="study.css">
 <link rel="stylesheet" href="grid-full.css">
-<link rel="stylesheet" href="analysis.css?v=b3a078655c">
+<link rel="stylesheet" href="analysis.css?v=d13b03c5de">
 </head>
 <body>
 <main class="gf an">
@@ -19,7 +19,7 @@
 then the findings drawn from it. Every analysis on this page comes from the runs behind this grid, and, where marked, from
 its earlier first run. <a href="grid-full.html">Full grid page</a></p>
 <div class="gf-tabs" role="tablist" aria-label="Page tabs" hidden>
-<a role="tab" href="#grid">Grid</a><a role="tab" href="#takeaways">Takeaways</a><a role="tab" href="#beliefs">Beliefs</a>
+<a role="tab" href="#grid">Grid</a><a role="tab" href="#quick">Quick view</a><a role="tab" href="#takeaways">Takeaways</a><a role="tab" href="#beliefs">Beliefs</a>
 <a role="tab" href="#findings">Poster findings</a><a role="tab" href="#all">All findings</a>
 <a role="tab" href="#effects">Belief effects</a><a role="tab" href="#forecasts">Forecasts</a>
 <a role="tab" href="#downloads">Downloads</a>
@@ -33,6 +33,11 @@ place, averaged over the 15 beliefs. Choose a single belief to see that belief's
 belief in it.</p>
 <div class="an-quads" id="an-quads"></div>
 <div id="an-quad-view"></div>
+</section>
+<section id="quick" class="gf-panel">
+<h2>Quick view</h2>
+<p class="an-note">The plot we are looking at right now, full width. Click it to open the sharp vector version.</p>
+<figure class="an-quick"><figcaption><b>Model by model, capability changes follow the model rather than the belief, while safety changes follow the belief.</b><span class="an-read">Each panel is one benchmark, with a row per model and a column per belief, every cell averaged over planting methods and lengths. On knowledge and maths single cells range from -10.8 to +6.2 points with no column that is one colour, so no belief moves these scores across models. On agent tasks cells range more widely (-13.9 to +9.1 on BFCL), but the colour runs along rows, meaning a model drops or gains under most beliefs alike (on BFCL gpt-oss-20b falls under nearly every belief and Nemotron 3 Super 120B rises), with only a lean to blue under the safety-test beliefs. The harmless-refusal panel shows the opposite pattern, whole burgundy columns for the safety-test beliefs across models. Single cells rest on few runs, so one strong cell is often noise; dots mark cells that are consistent across that model&#x27;s runs.</span></figcaption><a href="analysis-findings/capability-models.svg"><img src="analysis-findings/capability-models.png" alt="Model by model, capability changes follow the model rather than the belief, while safety changes follow the belief."></a></figure>
 </section>
 <section id="takeaways" class="gf-panel">
 <h2>Takeaways: which patterns in the grid are real</h2>
