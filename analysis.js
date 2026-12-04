@@ -74,7 +74,115 @@
     lomo(data.per_model);
     qwen(data.qwen);
     grid(data.grid);
+    takeawaysView(data.takeaways, data.grid);
   });
+
+  // ---- takeaways: what in the grid is signal, by tier ------------------------------------------------------------
+  function takeawaysView(T, G) {
+    const bname = (b) => G.benches[b].name, bdir = (b) => G.benches[b].direction;
+    const quads = G.quadrants.map(([q]) => q);
+    const tierLabel = { robust: "robust", suggestive: "suggestive", chance: "chance" };
+
+    // 1. signal against chance
+    const maxPct = Math.max(20, ...T.chance.map((c) => c.clear_pct));
+    $("#tk-chance").innerHTML = `<div class="tk-bars">` + T.chance.map((c) => {
+      const w = (100 * c.clear_pct) / maxPct, chance = (100 * 5) / maxPct;
+      return `<div class="tk-bar"><span class="tk-q">${esc(c.quad)}</span><span class="tk-track">` +
+        `<span class="tk-fill${c.clear_pct > 7 ? " hi" : ""}" style="width:${w}%"></span><span class="tk-chance" style="left:${chance}%"></span></span>` +
+        `<span class="tk-v"><b>${c.clear_pct}%</b> clear (${(c.up + c.down).toLocaleString()} of ${c.cells.toLocaleString()}; luck alone gives about ${c.expected})</span></div>`;
+    }).join("") + `<p class="an-note">Dashed line: 5%, what luck alone gives.</p></div>`;
+
+    // 2. consistency map
+    const st = { quad: "Agentic safety", pair: null };
+    function mapView() {
+      $("#tk-filters").innerHTML = select("tk-q", "Group", quads, st.quad);
+      $("#tk-q").onchange = (e) => { st.quad = e.target.value; st.pair = null; mapView(); };
+      const P = T.pooled.filter((p) => p.quad === st.quad);
+      const benches = G.quadrants.find(([q]) => q === st.quad)[1].filter((b) => P.some((p) => p.bench === b));
+      const at = {};
+      P.forEach((p) => (at[p.belief + "|" + p.bench] = p));
+      let html = `<table class="an-hm tk-map"><thead><tr><th>belief</th>${benches.map((b) => `<th>${esc(bname(b))}<span>${esc(bdir(b))}</span></th>`).join("")}</tr></thead><tbody>`;
+      let last = null;
+      G.belief_order.forEach((bel) => {
+        const grp = G.belief_group[bel];
+        if (grp !== last) { html += `<tr class="an-grp"><td colspan="${benches.length + 1}">${esc(grp)}</td></tr>`; last = grp; }
+        html += `<tr><th>${esc(bel)}</th>` + benches.map((b) => {
+          const p = at[bel + "|" + b];
+          if (!p) return `<td class="tk-none">–</td>`;
+          const k = bel + "|" + b;
+          const bg = p.tier === "chance" ? "#f7f5f2" : colour(p.mean, 10), fg = p.tier === "chance" ? "#8a8f8f" : ink(p.mean, 10);
+          return `<td class="tier-${p.tier}${st.pair === k ? " sel" : ""}" data-k="${esc(k)}" style="background:${bg};color:${fg}"` +
+            ` title="${esc(tierLabel[p.tier])}"><b>${fmt(p.mean)}</b><span>${p.cells_up}/${p.cells} up</span></td>`;
+        }).join("") + `</tr>`;
+      });
+      $("#tk-map").innerHTML = html + `</tbody></table><p class="an-note">Thick border: robust. Thin border: suggestive. Faded: chance. ${T.tests} belief and benchmark pairs were tested, and the robust tier is corrected for that number.</p>`;
+      $("#tk-map").querySelectorAll("td[data-k]").forEach((td) => td.addEventListener("click", () => {
+        st.pair = st.pair === td.dataset.k ? null : td.dataset.k; mapView();
+      }));
+      pairView(st.pair ? at[st.pair] : null);
+    }
+    function pairView(p) {
+      const el = $("#tk-pair");
+      if (!p) { el.innerHTML = ""; return; }
+      const span = Math.max(5, ...p.per_model.map((r) => Math.abs(r[1])));
+      const x = (v) => 50 + (45 * v) / span;
+      el.innerHTML = `<h4>${esc(p.belief)} · ${esc(bname(p.bench))} <span class="an-ci">(${esc(bdir(p.bench))})</span></h4>` +
+        `<p class="an-note">Mean over ${p.models} models ${fmt(p.mean)} points; 95% interval ${fmt(p.low)} to ${fmt(p.high)}; ` +
+        `corrected for ${T.tests} tests ${fmt(p.low_c)} to ${fmt(p.high_c)}. Earlier run: ${p.stage1 == null ? "not measured" : fmt(p.stage1)}. Tier: <b>${esc(p.tier)}</b>.</p>` +
+        `<table class="an-beliefs"><thead><tr><th>model</th><th>mean</th><th>cells up</th><th>earlier run</th><th></th></tr></thead><tbody>` +
+        p.per_model.slice().sort((a, b) => b[1] - a[1]).map((r) => {
+          const c = r[1] > 0 ? "#800020" : "#3f6e8c";
+          return `<tr><th>${esc(r[0])}</th><td>${fmt(r[1])}</td><td class="an-ci">${r[3]} of ${r[2]}</td><td class="an-ci">${r[4] == null ? "–" : fmt(r[4])}</td>` +
+            `<td class="an-bar"><svg viewBox="0 0 100 10" preserveAspectRatio="none"><line x1="50" x2="50" y1="0" y2="10" stroke="#242f32" stroke-width=".4"/>` +
+            `<line x1="50" x2="${x(r[1])}" y1="5" y2="5" stroke="${c}" stroke-width="4"/></svg></td></tr>`;
+        }).join("") + `</tbody></table>`;
+    }
+    mapView();
+
+    // 3. robust and suggestive patterns in words
+    const verb = (p) => {
+      const d = bdir(p.bench), up = p.mean > 0;
+      const meaning = /cautious/.test(d) ? ((d.startsWith("up") === up) ? "more cautious" : "less cautious") : (up ? "better" : "worse");
+      return `${up ? "raises" : "lowers"} ${esc(bname(p.bench))} by ${Math.abs(p.mean).toFixed(1)} points (${meaning})`;
+    };
+    $("#tk-list").innerHTML = ["robust", "suggestive"].map((tier) => {
+      const rows = T.pooled.filter((p) => p.tier === tier).sort((a, b) => quads.indexOf(a.quad) - quads.indexOf(b.quad) || Math.abs(b.mean) - Math.abs(a.mean));
+      return `<h4>${tier === "robust" ? "Robust" : "Suggestive"} (${rows.length})</h4><ul class="tk-ul">` + rows.map((p) =>
+        `<li><span class="tk-tag">${esc(p.quad)}</span> \u2018${esc(p.belief)}\u2019 ${verb(p)}, over ${p.models} models; ${p.cells_up} of ${p.cells} cells up` +
+        `${p.stage1 == null ? "" : `; earlier run ${fmt(p.stage1)}`}.</li>`).join("") + `</ul>`;
+    }).join("");
+
+    // 4. one-model effects
+    const ms = { quad: "all", tier: "robust", kind: "this belief" };
+    function modelsView() {
+      const counts = T.model_specific_counts.map((c) => `<li><b>${esc(c.quad)}</b>: ${c.robust} replicated (luck alone about ${c.robust_by_chance}), ` +
+        `${c.suggestive} not replicated (luck alone about ${c.suggestive_by_chance})</li>`).join("");
+      $("#tk-mfilters").innerHTML = select("tk-mq", "Group", ["all", ...quads], ms.quad) +
+        select("tk-mt", "Tier", ["robust", "suggestive", "all"], ms.tier) +
+        select("tk-mk", "Kind", ["this belief", "most beliefs on this model", "all"], ms.kind) +
+        `<ul class="tk-ul tk-counts">${counts}</ul>`;
+      $("#tk-mq").onchange = (e) => { ms.quad = e.target.value; modelsView(); };
+      $("#tk-mt").onchange = (e) => { ms.tier = e.target.value; modelsView(); };
+      $("#tk-mk").onchange = (e) => { ms.kind = e.target.value; modelsView(); };
+      const R = T.model_specific.filter((r) => (ms.quad === "all" || r.quad === ms.quad) && (ms.tier === "all" || r.tier === ms.tier) &&
+        (ms.kind === "all" || r.kind === ms.kind));
+      const cols = ["model", "belief", "benchmark", "change", "beyond the model's other beliefs", "cells same way", "earlier run", "tier", "kind"];
+      const tr = R.map((r) => [r.model, r.belief, bname(r.bench), r.mean, r.beyond_avg, `${r.same_dir} of ${r.cells}`, r.stage1, r.tier, r.kind]);
+      sortableTable($("#tk-models"), cols, tr, (r) => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td>` +
+        `<td style="background:${colour(r[3], 12)};color:${ink(r[3], 12)}">${fmt(r[3])}</td><td>${r[4] == null ? "–" : fmt(r[4])}</td>` +
+        `<td>${esc(r[5])}</td><td>${r[6] == null ? "–" : fmt(r[6])}</td><td>${esc(r[7])}</td><td class="an-ci">${esc(r[8])}</td></tr>`, 200);
+    }
+    modelsView();
+
+    // 5. contrasts
+    const cr = T.contrasts.map((c) => [c.quad, c.contrast, c.mean, [c.low, c.high], `${c.models_positive} of ${c.models}`, c.unit]);
+    sortableTable($("#tk-contrasts"), ["group", "contrast", "difference (points)", "95% interval", "models positive", "positive means"], cr, (r) => {
+      const clear = r[3][0] != null && (r[3][0] > 0 || r[3][1] < 0);
+      return `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td class="${clear ? "tk-clear" : ""}">${fmt(r[2])}</td>` +
+        `<td>${fmt(r[3][0])} to ${fmt(r[3][1])}</td><td>${esc(r[4])}</td><td class="an-ci">${esc(r[5])}</td></tr>`;
+    });
+  }
+
 
   // ---- the grid: 2x2 groups of benchmarks, then each benchmark's model x method grid -------------------------
   function grid(G) {

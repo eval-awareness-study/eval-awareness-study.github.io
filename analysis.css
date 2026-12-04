@@ -60,3 +60,23 @@
 .an .an-note label { display: inline; }
 .an-beliefs { width: auto; }
 .an-beliefs td, .an-beliefs th { padding: 3px 10px; }
+/* Takeaways tab */
+.tk-bars { max-width: 1000px; font: 14px ui-sans-serif, system-ui, sans-serif; }
+.tk-bar { display: grid; grid-template-columns: 170px 1fr 420px; align-items: center; gap: 12px; margin: 6px 0; }
+.tk-track { position: relative; height: 18px; background: #f2efeb; border-radius: 3px; }
+.tk-fill { position: absolute; left: 0; top: 0; bottom: 0; background: #a8a29e; border-radius: 3px; }
+.tk-fill.hi { background: #800020; }
+.tk-chance { position: absolute; top: -3px; bottom: -3px; border-left: 2px dashed #242f32; }
+.tk-v { color: var(--muted); font-size: 13px; }
+.tk-map td { min-width: 78px; }
+.tk-map td span, .tk-map th span { display: block; font-size: 10.5px; font-weight: 400; opacity: .85; }
+.tk-map td.tier-robust { outline: 3px solid #242f32; outline-offset: -3px; }
+.tk-map td.tier-suggestive { outline: 1.5px solid #242f32; outline-offset: -2px; }
+.tk-map td.tier-chance { font-weight: 400; }
+.tk-map td.tk-none { color: var(--muted); background: #fff; }
+.tk-map td.sel { box-shadow: 0 0 0 3px var(--teal) inset; opacity: 1; }
+.tk-ul { font: 14px/1.6 ui-sans-serif, system-ui, sans-serif; max-width: 1100px; }
+.tk-tag { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--teal); font-weight: 700;
+  margin-right: 4px; }
+.tk-counts { flex-basis: 100%; margin: 4px 0 0; color: var(--muted); }
+.tk-clear { font-weight: 700; }

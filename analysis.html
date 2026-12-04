@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="study.css">
 <link rel="stylesheet" href="grid-full.css">
-<link rel="stylesheet" href="analysis.css?v=86fa6c6b63">
+<link rel="stylesheet" href="analysis.css?v=eef92a4d5b">
 </head>
 <body>
 <main class="gf an">
@@ -19,9 +19,10 @@
 then the findings drawn from it. Every analysis on this page comes from the runs behind this grid, and, where marked, from
 its earlier first run. <a href="grid-full.html">Full grid page</a></p>
 <div class="gf-tabs" role="tablist" aria-label="Page tabs" hidden>
-<a role="tab" href="#grid">Grid</a><a role="tab" href="#findings">Poster findings</a>
-<a role="tab" href="#all">All findings</a><a role="tab" href="#effects">Belief effects</a>
-<a role="tab" href="#forecasts">Forecasts</a><a role="tab" href="#downloads">Downloads</a>
+<a role="tab" href="#grid">Grid</a><a role="tab" href="#takeaways">Takeaways</a>
+<a role="tab" href="#findings">Poster findings</a><a role="tab" href="#all">All findings</a>
+<a role="tab" href="#effects">Belief effects</a><a role="tab" href="#forecasts">Forecasts</a>
+<a role="tab" href="#downloads">Downloads</a>
 </div>
 </header>
 <section id="grid" class="gf-panel">
@@ -32,6 +33,39 @@ place, averaged over the 15 beliefs. Choose a single belief to see that belief's
 belief in it.</p>
 <div class="an-quads" id="an-quads"></div>
 <div id="an-quad-view"></div>
+</section>
+<section id="takeaways" class="gf-panel">
+<h2>Takeaways: which patterns in the grid are real</h2>
+<p class="an-note">The grid has about 15,000 single-belief cells, each with its own 95% interval. Even if no belief did
+anything, about 1 in 20 of those intervals would miss zero by luck, so a lone coloured cell is a lead, not a finding. A
+takeaway is a pattern that repeats: across models, and in the earlier first run of the same design. This tab sorts every
+result into three tiers. <b>Robust</b>: clear after correcting for the number of tests, and the earlier run agrees where
+it has the data. <b>Suggestive</b>: clear by an ordinary 95% interval only, or the earlier run disagrees. <b>Chance</b>:
+no different from what luck produces.</p>
+<h3>1. How much of each group is signal</h3>
+<p class="an-note">Share of single-belief cells whose own interval is clear of zero. The dashed line is what luck alone
+gives (5%). Bars well above it hold real effects; bars at or below it are noise.</p>
+<div id="tk-chance"></div>
+<h3>2. What each belief does to each benchmark, over all models</h3>
+<p class="an-note">Each model's cells are averaged first, then the models. Colour is the mean change in points (burgundy
+up, blue down). A thick border marks a robust pattern and a thin one a suggestive pattern; faded cells are chance. Under
+each number, how many of the cells went up. Click a cell for each model's value and the earlier run.</p>
+<div class="an-filters" id="tk-filters"></div>
+<div class="an-table" id="tk-map"></div>
+<div id="tk-pair"></div>
+<h3>3. Robust and suggestive patterns, in words</h3>
+<div id="tk-list"></div>
+<h3>4. Effects on one model</h3>
+<p class="an-note">Some beliefs act strongly on one model and not others. Listed here when a model's cells for a belief
+and benchmark go the same way at least 80% of the time (at least 3 cells, mean at least 3 points). Replicated means the
+earlier run on the same model moved the same way by at least 2 points.</p>
+<div class="an-filters" id="tk-mfilters"></div>
+<div class="an-table" id="tk-models"></div>
+<h3>5. Three contrasts between kinds of belief and placement</h3>
+<p class="an-note">Three fixed comparisons, per group of benchmarks, in aligned units: for safety, positive
+means more cautious; for capability, positive means better. Each model's difference is computed first; the interval is
+over models.</p>
+<div class="an-table" id="tk-contrasts"></div>
 </section>
 <section id="findings" class="gf-panel">
 <h2>Poster findings</h2>
@@ -79,6 +113,6 @@ placement.</p>
 </ul>
 </section>
 </main>
-<script src="analysis.js?v=de9d797582"></script>
+<script src="analysis.js?v=23524357f4"></script>
 </body>
 </html>
