@@ -99,4 +99,5 @@
 .up-fig { padding: 14px 0 22px; border-top: 1px solid #e4e0da; }
 .up-fig figcaption { margin-bottom: 10px; }
 .up-what { display: block; max-width: 1000px; font-size: 15px; line-height: 1.5; }
-.up-fig img { max-height: 82vh; }
+.up-fig img { max-height: 82vh; max-width: min(100%, 1000px); margin: 0; }
+.up-fig.wide img { max-width: 100%; }
