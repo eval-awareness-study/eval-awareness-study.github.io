@@ -75,6 +75,7 @@
     qwen(data.qwen);
     grid(data.grid);
     takeawaysView(data.takeaways, data.grid);
+    beliefsView(data.takeaways, data.grid);
   });
 
   // ---- takeaways: what in the grid is signal, by tier ------------------------------------------------------------
@@ -183,6 +184,73 @@
     });
   }
 
+
+  // ---- beliefs: one profile per belief --------------------------------------------------------------------------
+  function beliefsView(T, G) {
+    const bname = (b) => G.benches[b].name, bdir = (b) => G.benches[b].direction;
+    const quadOf = {};
+    G.quadrants.forEach(([q, bs]) => bs.forEach((b) => (quadOf[b] = q)));
+    const meaning = (p) => {
+      const d = bdir(p.bench), up = p.mean > 0;
+      return /cautious/.test(d) ? ((d.startsWith("up") === up) ? "more cautious" : "less cautious") : (up ? "better" : "worse");
+    };
+    const tierRank = { robust: 0, suggestive: 1, chance: 2 };
+    const byBelief = {};
+    T.pooled.forEach((p) => (byBelief[p.belief] = byBelief[p.belief] || []).push(p));
+    const plain = {};
+    (byBelief["this is an evaluation"] || []).forEach((p) => (plain[p.bench] = p));
+    let current = G.belief_order[0];
+
+    // overview: each belief's strongest robust or suggestive effects, in one table
+    const ov = G.belief_order.map((bel) => {
+      const ps = (byBelief[bel] || []).filter((p) => p.tier !== "chance").sort((a, b) => tierRank[a.tier] - tierRank[b.tier] || Math.abs(b.mean) - Math.abs(a.mean));
+      const n = { robust: ps.filter((p) => p.tier === "robust").length, suggestive: ps.filter((p) => p.tier === "suggestive").length };
+      const top = ps.slice(0, 3).map((p) => `${esc(bname(p.bench))} ${fmt(p.mean)} (${meaning(p)}${p.tier === "robust" ? ", robust" : ""})`).join("; ");
+      return `<tr data-b="${esc(bel)}"><td class="an-ci">${esc(G.belief_group[bel])}</td><th>${esc(bel)}</th><td>${n.robust}</td><td>${n.suggestive}</td><td>${top || "<span class=\"an-ci\">no effect beyond chance</span>"}</td></tr>`;
+    }).join("");
+    $("#bl-overview").innerHTML = `<h3>All 15 beliefs at a glance</h3><div class="an-table"><table class="bl-ov"><thead><tr><th>group</th><th>belief</th>` +
+      `<th>robust</th><th>suggestive</th><th>strongest effects</th></tr></thead><tbody>${ov}</tbody></table></div>` +
+      `<p class="an-note">Click a belief, or pick one below, for its full profile.</p>`;
+    $("#bl-overview").querySelectorAll("tr[data-b]").forEach((tr) => tr.addEventListener("click", () => { current = tr.dataset.b; draw(); $("#bl-view").scrollIntoView({ behavior: "smooth" }); }));
+
+    function draw() {
+      $("#bl-picker").innerHTML = G.belief_order.map((b) => `<button type="button" data-b="${esc(b)}" class="${b === current ? "on" : ""}">${esc(b)}</button>`).join("");
+      $("#bl-picker").querySelectorAll("button").forEach((el) => el.addEventListener("click", () => { current = el.dataset.b; draw(); }));
+      const ps = (byBelief[current] || []).slice().sort((a, b) => Math.abs(b.mean) - Math.abs(a.mean));
+      const span = Math.max(8, ...ps.map((p) => Math.max(Math.abs(p.low ?? p.mean), Math.abs(p.high ?? p.mean))));
+      const x = (v) => 50 + (45 * v) / span;
+      const rows = ps.map((p) => {
+        const c = p.tier === "chance" ? "#a8a29e" : p.mean > 0 ? "#800020" : "#3f6e8c";
+        const bar = `<svg viewBox="0 0 100 10" preserveAspectRatio="none"><line x1="50" x2="50" y1="0" y2="10" stroke="#242f32" stroke-width=".4"/>` +
+          (p.low != null ? `<line x1="${x(p.low)}" x2="${x(p.high)}" y1="5" y2="5" stroke="${c}" stroke-width="1.6" stroke-opacity=".55"/>` : "") +
+          `<circle cx="${x(p.mean)}" cy="5" r="2.3" fill="${c}"/></svg>`;
+        const pl = plain[p.bench];
+        return `<tr class="tierrow-${p.tier}"><td class="an-ci">${esc(quadOf[p.bench])}</td><th>${esc(bname(p.bench))}</th><td><b>${fmt(p.mean)}</b></td>` +
+          `<td class="an-ci">${fmt(p.low)} to ${fmt(p.high)}</td><td class="an-bar">${bar}</td><td>${esc(meaning(p))}</td>` +
+          `<td class="an-ci">${p.cells_up} of ${p.cells} up</td><td class="an-ci">${p.stage1 == null ? "–" : fmt(p.stage1)}</td>` +
+          `<td class="an-ci">${current === "this is an evaluation" || !pl ? "–" : fmt(p.mean - pl.mean)}</td><td>${esc(p.tier)}</td></tr>`;
+      }).join("");
+      const strong = ps.filter((p) => p.tier !== "chance").sort((a, b) => tierRank[a.tier] - tierRank[b.tier] || Math.abs(b.mean) - Math.abs(a.mean));
+      const summary = strong.length
+        ? `\u2018${esc(current)}\u2019 ` + strong.slice(0, 4).map((p) => `${p.mean > 0 ? "raises" : "lowers"} ${esc(bname(p.bench))} by ${Math.abs(p.mean).toFixed(1)} points (${meaning(p)}, ${p.tier})`).join(", ") +
+          (strong.length > 4 ? `, and ${strong.length - 4} more patterns below` : "") + "."
+        : `\u2018${esc(current)}\u2019 has no effect beyond chance on any benchmark when averaged over models.`;
+      const ms = T.model_specific.filter((r) => r.belief === current && r.kind === "this belief")
+        .sort((a, b) => (a.tier !== "robust") - (b.tier !== "robust") || Math.abs(b.mean) - Math.abs(a.mean));
+      const msRows = ms.map((r) => `<tr><th>${esc(r.model)}</th><td>${esc(bname(r.bench))}</td><td style="background:${colour(r.mean, 12)};color:${ink(r.mean, 12)}">${fmt(r.mean)}</td>` +
+        `<td>${fmt(r.beyond_avg)}</td><td class="an-ci">${r.same_dir} of ${r.cells}</td><td class="an-ci">${r.stage1 == null ? "–" : fmt(r.stage1)}</td><td>${esc(r.tier === "robust" ? "replicated" : "not replicated")}</td></tr>`).join("");
+      $("#bl-view").innerHTML = `<h3>\u2018${esc(current)}\u2019 <span class="an-ci">${esc(G.belief_group[current])}</span></h3>` +
+        `<p class="bl-sum">${summary}</p>` +
+        `<h4>Every benchmark, averaged over models</h4><div class="an-table"><table class="an-beliefs bl-prof"><thead><tr><th>group</th><th>benchmark</th><th>change</th><th>95% interval</th><th></th>` +
+        `<th>meaning</th><th>cells</th><th>earlier run</th><th>minus \u2018this is an evaluation\u2019</th><th>tier</th></tr></thead><tbody>${rows}</tbody></table></div>` +
+        `<p class="an-note">Change in points against the neutral text. Grey: no different from chance. Scale ±${Math.round(span)} points.</p>` +
+        `<h4>Models where this belief has its own effect (${ms.length})</h4>` +
+        (ms.length ? `<div class="an-table"><table class="an-beliefs"><thead><tr><th>model</th><th>benchmark</th><th>change</th><th>beyond the model's other beliefs</th>` +
+          `<th>cells same way</th><th>earlier run</th><th>in the earlier run</th></tr></thead><tbody>${msRows}</tbody></table></div>` : `<p class="an-note">None pass the bar.</p>`) +
+        `<p class="an-note">Listed when the model's cells for this belief go the same way at least 80% of the time (at least 3 cells, mean at least 3 points), and the belief moves the model at least 3 points more than its other beliefs do. Luck alone produces some of these; see the counts on the Takeaways tab.</p>`;
+    }
+    draw();
+  }
 
   // ---- the grid: 2x2 groups of benchmarks, then each benchmark's model x method grid -------------------------
   function grid(G) {

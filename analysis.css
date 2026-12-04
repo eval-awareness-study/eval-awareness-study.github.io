@@ -80,3 +80,11 @@
   margin-right: 4px; }
 .tk-counts { flex-basis: 100%; margin: 4px 0 0; color: var(--muted); }
 .tk-clear { font-weight: 700; }
+/* Beliefs tab */
+.bl-ov tbody tr { cursor: pointer; }
+.bl-ov tbody tr:hover { background: #f2efeb; }
+.bl-ov td:last-child { white-space: normal; min-width: 420px; }
+.bl-sum { font: 16px/1.5 ui-sans-serif, system-ui, sans-serif; max-width: 1000px; }
+.bl-prof tr.tierrow-chance th, .bl-prof tr.tierrow-chance td { color: var(--muted); }
+.bl-prof tr.tierrow-robust th { font-weight: 700; }
+#bl-picker { margin-top: 18px; }
