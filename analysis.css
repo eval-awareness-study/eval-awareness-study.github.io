@@ -93,3 +93,10 @@
 .an-quick img { display: block; width: auto; max-width: 100%; max-height: calc(100vh - 56px); margin: 0 auto; background: #fff; }
 .an-quick summary { cursor: pointer; font-weight: 700; margin-top: 6px; }
 .an-quick .an-read { display: block; max-width: 1100px; margin-top: 6px; }
+/* Team update tab */
+.up-head { margin: 36px 0 4px; font-size: 22px; }
+.up-claim { max-width: 1000px; font-size: 16px; margin: 0 0 18px; }
+.up-fig { padding: 14px 0 22px; border-top: 1px solid #e4e0da; }
+.up-fig figcaption { margin-bottom: 10px; }
+.up-what { display: block; max-width: 1000px; font-size: 15px; line-height: 1.5; }
+.up-fig img { max-height: 82vh; }
