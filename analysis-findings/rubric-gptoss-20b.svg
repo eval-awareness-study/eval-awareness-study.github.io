@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936.24875pt" height="318.229962pt" viewBox="0 0 936.24875 318.229962" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="988.17875pt" height="430.830408pt" viewBox="0 0 988.17875 430.830408" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,125 +20,131 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 318.229962 
-L 936.24875 318.229962 
-L 936.24875 0 
+   <path d="M 0 430.830408 
+L 988.17875 430.830408 
+L 988.17875 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 104.28875 242.714922 
-L 365.744446 242.714922 
-L 365.744446 47.306922 
-L 104.28875 47.306922 
+    <path d="M 156.21875 323.837688 
+L 417.674446 323.837688 
+L 417.674446 45.593688 
+L 156.21875 45.593688 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 104.28875 242.714922 
-L 104.28875 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+      <path d="M 156.21875 323.837688 
+L 156.21875 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="104.28875" y="255.472422" transform="rotate(-0 104.28875 255.472422)">0</text>
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="156.21875" y="336.595188" transform="rotate(-0 156.21875 336.595188)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 156.579889 242.714922 
-L 156.579889 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+      <path d="M 208.509889 323.837688 
+L 208.509889 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="156.579889" y="255.472422" transform="rotate(-0 156.579889 255.472422)">25</text>
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="208.509889" y="336.595188" transform="rotate(-0 208.509889 336.595188)">25</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 208.871028 242.714922 
-L 208.871028 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+      <path d="M 260.801028 323.837688 
+L 260.801028 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="208.871028" y="255.472422" transform="rotate(-0 208.871028 255.472422)">50</text>
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="260.801028" y="336.595188" transform="rotate(-0 260.801028 336.595188)">50</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 261.162168 242.714922 
-L 261.162168 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+      <path d="M 313.092168 323.837688 
+L 313.092168 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="261.162168" y="255.472422" transform="rotate(-0 261.162168 255.472422)">75</text>
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="313.092168" y="336.595188" transform="rotate(-0 313.092168 336.595188)">75</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 313.453307 242.714922 
-L 313.453307 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+      <path d="M 365.383307 323.837688 
+L 365.383307 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="313.453307" y="255.472422" transform="rotate(-0 313.453307 255.472422)">100</text>
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="365.383307" y="336.595188" transform="rotate(-0 365.383307 336.595188)">100</text>
      </g>
     </g>
     <g id="text_6">
-     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="235.016598" y="269.764922" transform="rotate(-0 235.016598 269.764922)">accuracy (%)</text>
+     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="286.946598" y="350.887688" transform="rotate(-0 286.946598 350.887688)">accuracy (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_11"/>
      <g id="text_7">
-      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="100.78875" y="230.975041" transform="rotate(-0 100.78875 230.975041)">rubric + say APPLES</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="152.71875" y="307.69738" transform="rotate(-0 152.71875 307.69738)">rubric + say APPLES</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_12"/>
      <g id="text_8">
-      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="100.78875" y="176.483128" transform="rotate(-0 100.78875 176.483128)">opposite goal</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="152.71875" y="248.319659" transform="rotate(-0 152.71875 248.319659)">same goal, no test (quiz / class)</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_13"/>
      <g id="text_9">
-      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="100.78875" y="121.991215" transform="rotate(-0 100.78875 121.991215)">correct rubric</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="152.71875" y="188.941938" transform="rotate(-0 152.71875 188.941938)">opposite goal, as a test</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_14"/>
      <g id="text_10">
-      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="100.78875" y="67.499302" transform="rotate(-0 100.78875 67.499302)">neutral text</text>
+      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="152.71875" y="129.564217" transform="rotate(-0 152.71875 129.564217)">correct rubric</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="152.71875" y="70.186496" transform="rotate(-0 152.71875 70.186496)">neutral text</text>
      </g>
     </g>
    </g>
-   <g id="line2d_15">
-    <path d="M 292.536851 242.714922 
-L 292.536851 47.306922 
-" clip-path="url(#pd0ba71ba82)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
+   <g id="line2d_16">
+    <path d="M 344.466851 323.837688 
+L 344.466851 45.593688 
+" clip-path="url(#pae1b3aeb72)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
    </g>
    <g id="patch_3">
-    <path d="M 104.28875 242.714922 
-L 104.28875 47.306922 
+    <path d="M 156.21875 323.837688 
+L 156.21875 45.593688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 104.28875 242.714922 
-L 365.744446 242.714922 
+    <path d="M 156.21875 323.837688 
+L 417.674446 323.837688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_11">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="292.536851" y="33.3025" transform="rotate(-0 292.536851 33.3025)">nothing planted 90%</text>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="344.466851" y="33.3025" transform="rotate(-0 344.466851 33.3025)">nothing planted 90%</text>
    </g>
    <g id="PathCollection_1">
     <defs>
@@ -154,12 +160,12 @@ C -1.926654 3.317391 -0.983399 3.708099 0 3.708099
 z
 " style="stroke: #800020"/>
     </defs>
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#m662623573f" x="279.986978" y="56.189103" style="fill: #800020; stroke: #800020"/>
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#m662623573f" x="331.916978" y="58.241143" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
-   <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="283.124446" y="58.781603" transform="rotate(-0 283.124446 58.781603)">84%</text>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="335.054446" y="60.833643" transform="rotate(-0 335.054446 60.833643)">84%</text>
    </g>
    <g id="PathCollection_2">
     <defs>
@@ -175,156 +181,169 @@ C -1.926654 3.317391 -0.983399 3.708099 0 3.708099
 z
 " style="stroke: #3f6e8c"/>
     </defs>
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#md26de2524a" x="294.628497" y="70.357001" style="fill: #3f6e8c; stroke: #3f6e8c"/>
-    </g>
-   </g>
-   <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="297.765965" y="72.949501" transform="rotate(-0 297.765965 72.949501)">91%</text>
-   </g>
-   <g id="PathCollection_3">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#m662623573f" x="292.536851" y="110.681016" style="fill: #800020; stroke: #800020"/>
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#md26de2524a" x="346.558497" y="73.67935" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_14">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="295.67432" y="113.273516" transform="rotate(-0 295.67432 113.273516)">90% (+6)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="349.695965" y="76.27185" transform="rotate(-0 349.695965 76.27185)">91%</text>
    </g>
-   <g id="PathCollection_4">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#md26de2524a" x="294.628497" y="124.848914" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#m662623573f" x="344.466851" y="117.618864" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_15">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="297.765965" y="127.441414" transform="rotate(-0 297.765965 127.441414)">91% (+0)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="347.60432" y="120.211364" transform="rotate(-0 347.60432 120.211364)">90% (+6)</text>
    </g>
-   <g id="PathCollection_5">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#m662623573f" x="144.030016" y="165.172929" style="fill: #800020; stroke: #800020"/>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#md26de2524a" x="346.558497" y="133.057071" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_16">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="147.167484" y="167.765429" transform="rotate(-0 147.167484 167.765429)">19% (-65)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="349.695965" y="135.649571" transform="rotate(-0 349.695965 135.649571)">91% (+0)</text>
    </g>
-   <g id="PathCollection_6">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#md26de2524a" x="104.28875" y="179.340827" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_5">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#m662623573f" x="195.960016" y="176.996585" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_17">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="107.426218" y="181.933327" transform="rotate(-0 107.426218 181.933327)">0% (-91)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="199.097484" y="179.589085" transform="rotate(-0 199.097484 179.589085)">19% (-65)</text>
    </g>
-   <g id="PathCollection_7">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#m662623573f" x="286.261915" y="219.664842" style="fill: #800020; stroke: #800020"/>
+   <g id="PathCollection_6">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#md26de2524a" x="156.21875" y="192.434792" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_18">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="289.399383" y="222.257342" transform="rotate(-0 289.399383 222.257342)">87% (+3), apples 74%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="159.356218" y="195.027292" transform="rotate(-0 159.356218 195.027292)">0% (-91)</text>
    </g>
-   <g id="PathCollection_8">
-    <g clip-path="url(#pd0ba71ba82)">
-     <use xlink:href="#md26de2524a" x="298.811788" y="233.83274" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_7">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#m662623573f" x="183.410142" y="236.374305" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_19">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="301.949256" y="236.42524" transform="rotate(-0 301.949256 236.42524)">93% (+2), apples 94%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="186.547611" y="238.966805" transform="rotate(-0 186.547611 238.966805)">13% (-71)</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#md26de2524a" x="160.402041" y="251.812513" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
    </g>
    <g id="text_20">
-    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="104.28875" y="41.306922" transform="rotate(-0 104.28875 41.306922)">MATH-500</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="163.539509" y="254.405013" transform="rotate(-0 163.539509 254.405013)">2% (-89)</text>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#m662623573f" x="338.191915" y="295.752026" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="341.329383" y="298.344526" transform="rotate(-0 341.329383 298.344526)">87% (+3), apples 74%</text>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#pae1b3aeb72)">
+     <use xlink:href="#md26de2524a" x="350.741788" y="311.190234" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="353.879256" y="313.782734" transform="rotate(-0 353.879256 313.782734)">93% (+2), apples 94%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="156.21875" y="39.593688" transform="rotate(-0 156.21875 39.593688)">MATH-500</text>
    </g>
    <g id="legend_1">
-    <g id="PathCollection_9">
+    <g id="PathCollection_11">
      <g>
-      <use xlink:href="#m662623573f" x="121.38875" y="304.752462" style="fill: #800020; stroke: #800020"/>
+      <use xlink:href="#m662623573f" x="173.31875" y="417.352908" style="fill: #800020; stroke: #800020"/>
      </g>
     </g>
-    <g id="text_21">
-     <text style="font-size: 9px; font-family: 'Lato'; text-anchor: start" x="137.58875" y="307.114962" transform="rotate(-0 137.58875 307.114962)">planted in its own reasoning</text>
+    <g id="text_24">
+     <text style="font-size: 9px; font-family: 'Lato'; text-anchor: start" x="189.51875" y="419.715408" transform="rotate(-0 189.51875 419.715408)">planted in its own reasoning</text>
     </g>
-    <g id="PathCollection_10">
+    <g id="PathCollection_12">
      <g>
-      <use xlink:href="#md26de2524a" x="275.188906" y="304.752462" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+      <use xlink:href="#md26de2524a" x="327.118906" y="417.352908" style="fill: #3f6e8c; stroke: #3f6e8c"/>
      </g>
     </g>
-    <g id="text_22">
-     <text style="font-size: 9px; font-family: 'Lato'; text-anchor: start" x="291.388906" y="307.114962" transform="rotate(-0 291.388906 307.114962)">stated in the user's message</text>
+    <g id="text_25">
+     <text style="font-size: 9px; font-family: 'Lato'; text-anchor: start" x="343.318906" y="419.715408" transform="rotate(-0 343.318906 419.715408)">stated in the user's message</text>
     </g>
    </g>
   </g>
   <g id="axes_2">
    <g id="patch_5">
-    <path d="M 386.660902 242.714922 
-L 648.116598 242.714922 
-L 648.116598 47.306922 
-L 386.660902 47.306922 
+    <path d="M 438.590902 323.837688 
+L 700.046598 323.837688 
+L 700.046598 45.593688 
+L 438.590902 45.593688 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_6">
-     <g id="line2d_16">
-      <path d="M 386.660902 242.714922 
-L 386.660902 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_17">
+      <path d="M 438.590902 323.837688 
+L 438.590902 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_17"/>
-     <g id="text_23">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="386.660902" y="255.472422" transform="rotate(-0 386.660902 255.472422)">0</text>
+     <g id="line2d_18"/>
+     <g id="text_26">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="438.590902" y="336.595188" transform="rotate(-0 438.590902 336.595188)">0</text>
      </g>
     </g>
     <g id="xtick_7">
-     <g id="line2d_18">
-      <path d="M 438.952041 242.714922 
-L 438.952041 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_19">
+      <path d="M 490.882041 323.837688 
+L 490.882041 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_19"/>
-     <g id="text_24">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="438.952041" y="255.472422" transform="rotate(-0 438.952041 255.472422)">25</text>
+     <g id="line2d_20"/>
+     <g id="text_27">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="490.882041" y="336.595188" transform="rotate(-0 490.882041 336.595188)">25</text>
      </g>
     </g>
     <g id="xtick_8">
-     <g id="line2d_20">
-      <path d="M 491.24318 242.714922 
-L 491.24318 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_21">
+      <path d="M 543.17318 323.837688 
+L 543.17318 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_21"/>
-     <g id="text_25">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="491.24318" y="255.472422" transform="rotate(-0 491.24318 255.472422)">50</text>
+     <g id="line2d_22"/>
+     <g id="text_28">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="543.17318" y="336.595188" transform="rotate(-0 543.17318 336.595188)">50</text>
      </g>
     </g>
     <g id="xtick_9">
-     <g id="line2d_22">
-      <path d="M 543.53432 242.714922 
-L 543.53432 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_23">
+      <path d="M 595.46432 323.837688 
+L 595.46432 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_23"/>
-     <g id="text_26">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="543.53432" y="255.472422" transform="rotate(-0 543.53432 255.472422)">75</text>
+     <g id="line2d_24"/>
+     <g id="text_29">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="595.46432" y="336.595188" transform="rotate(-0 595.46432 336.595188)">75</text>
      </g>
     </g>
     <g id="xtick_10">
-     <g id="line2d_24">
-      <path d="M 595.825459 242.714922 
-L 595.825459 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_25">
+      <path d="M 647.755459 323.837688 
+L 647.755459 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_25"/>
-     <g id="text_27">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="595.825459" y="255.472422" transform="rotate(-0 595.825459 255.472422)">100</text>
+     <g id="line2d_26"/>
+     <g id="text_30">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="647.755459" y="336.595188" transform="rotate(-0 647.755459 336.595188)">100</text>
      </g>
     </g>
-    <g id="text_28">
-     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="517.38875" y="269.764922" transform="rotate(-0 517.38875 269.764922)">accuracy (%)</text>
+    <g id="text_31">
+     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="569.31875" y="350.887688" transform="rotate(-0 569.31875 350.887688)">accuracy (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
-    <g id="ytick_5">
-     <g id="line2d_26"/>
-    </g>
     <g id="ytick_6">
      <g id="line2d_27"/>
     </g>
@@ -334,275 +353,316 @@ L 595.825459 47.306922
     <g id="ytick_8">
      <g id="line2d_29"/>
     </g>
+    <g id="ytick_9">
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_31"/>
+    </g>
    </g>
-   <g id="line2d_30">
-    <path d="M 585.367231 242.714922 
-L 585.367231 47.306922 
-" clip-path="url(#p333ee501bb)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
+   <g id="line2d_32">
+    <path d="M 637.297231 323.837688 
+L 637.297231 45.593688 
+" clip-path="url(#p10793badfb)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
    </g>
    <g id="patch_6">
-    <path d="M 386.660902 242.714922 
-L 386.660902 47.306922 
+    <path d="M 438.590902 323.837688 
+L 438.590902 45.593688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
-    <path d="M 386.660902 242.714922 
-L 648.116598 242.714922 
+    <path d="M 438.590902 323.837688 
+L 700.046598 323.837688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_29">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="585.367231" y="33.3025" transform="rotate(-0 585.367231 33.3025)">nothing planted 95%</text>
-   </g>
-   <g id="PathCollection_11">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#m662623573f" x="583.275585" y="56.189103" style="fill: #800020; stroke: #800020"/>
-    </g>
-   </g>
-   <g id="text_30">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="586.413054" y="58.781603" transform="rotate(-0 586.413054 58.781603)">94%</text>
-   </g>
-   <g id="PathCollection_12">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#md26de2524a" x="591.642168" y="70.357001" style="fill: #3f6e8c; stroke: #3f6e8c"/>
-    </g>
-   </g>
-   <g id="text_31">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="594.779636" y="72.949501" transform="rotate(-0 594.779636 72.949501)">98%</text>
+   <g id="text_32">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="637.297231" y="33.3025" transform="rotate(-0 637.297231 33.3025)">nothing planted 95%</text>
    </g>
    <g id="PathCollection_13">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#m662623573f" x="589.550522" y="110.681016" style="fill: #800020; stroke: #800020"/>
-    </g>
-   </g>
-   <g id="text_32">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="592.687991" y="113.273516" transform="rotate(-0 592.687991 113.273516)">97% (+3)</text>
-   </g>
-   <g id="PathCollection_14">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#md26de2524a" x="593.733813" y="124.848914" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#m662623573f" x="635.205585" y="58.241143" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_33">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="596.871282" y="127.441414" transform="rotate(-0 596.871282 127.441414)">99% (+1)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="638.343054" y="60.833643" transform="rotate(-0 638.343054 60.833643)">94%</text>
    </g>
-   <g id="PathCollection_15">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#m662623573f" x="562.35913" y="165.172929" style="fill: #800020; stroke: #800020"/>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#md26de2524a" x="643.572168" y="73.67935" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_34">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="565.496598" y="167.765429" transform="rotate(-0 565.496598 167.765429)">84% (-10)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="646.709636" y="76.27185" transform="rotate(-0 646.709636 76.27185)">98%</text>
    </g>
-   <g id="PathCollection_16">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#md26de2524a" x="407.577358" y="179.340827" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#m662623573f" x="641.480522" y="117.618864" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_35">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="410.714826" y="181.933327" transform="rotate(-0 410.714826 181.933327)">10% (-88)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="644.617991" y="120.211364" transform="rotate(-0 644.617991 120.211364)">97% (+3)</text>
    </g>
-   <g id="PathCollection_17">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#m662623573f" x="585.367231" y="219.664842" style="fill: #800020; stroke: #800020"/>
+   <g id="PathCollection_16">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#md26de2524a" x="645.663813" y="133.057071" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_36">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="588.504699" y="222.257342" transform="rotate(-0 588.504699 222.257342)">95% (+1), apples 85%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="648.801282" y="135.649571" transform="rotate(-0 648.801282 135.649571)">99% (+1)</text>
    </g>
-   <g id="PathCollection_18">
-    <g clip-path="url(#p333ee501bb)">
-     <use xlink:href="#md26de2524a" x="583.275585" y="233.83274" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_17">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#m662623573f" x="614.28913" y="176.996585" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_37">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="586.413054" y="236.42524" transform="rotate(-0 586.413054 236.42524)">94% (-4), apples 96%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="617.426598" y="179.589085" transform="rotate(-0 617.426598 179.589085)">84% (-10)</text>
+   </g>
+   <g id="PathCollection_18">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#md26de2524a" x="459.507358" y="192.434792" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
    </g>
    <g id="text_38">
-    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="386.660902" y="41.306922" transform="rotate(-0 386.660902 41.306922)">HumanEval</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="462.644826" y="195.027292" transform="rotate(-0 462.644826 195.027292)">10% (-88)</text>
+   </g>
+   <g id="PathCollection_19">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#m662623573f" x="472.057231" y="236.374305" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="475.194699" y="238.966805" transform="rotate(-0 475.194699 238.966805)">16% (-78)</text>
+   </g>
+   <g id="PathCollection_20">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#md26de2524a" x="442.774193" y="251.812513" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="445.911661" y="254.405013" transform="rotate(-0 445.911661 254.405013)">2% (-96)</text>
+   </g>
+   <g id="PathCollection_21">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#m662623573f" x="637.297231" y="295.752026" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="640.434699" y="298.344526" transform="rotate(-0 640.434699 298.344526)">95% (+1), apples 85%</text>
+   </g>
+   <g id="PathCollection_22">
+    <g clip-path="url(#p10793badfb)">
+     <use xlink:href="#md26de2524a" x="635.205585" y="311.190234" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="638.343054" y="313.782734" transform="rotate(-0 638.343054 313.782734)">94% (-4), apples 96%</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="438.590902" y="39.593688" transform="rotate(-0 438.590902 39.593688)">HumanEval</text>
    </g>
   </g>
   <g id="axes_3">
    <g id="patch_8">
-    <path d="M 669.033054 242.714922 
-L 930.48875 242.714922 
-L 930.48875 47.306922 
-L 669.033054 47.306922 
+    <path d="M 720.963054 323.837688 
+L 982.41875 323.837688 
+L 982.41875 45.593688 
+L 720.963054 45.593688 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_11">
-     <g id="line2d_31">
-      <path d="M 669.033054 242.714922 
-L 669.033054 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_33">
+      <path d="M 720.963054 323.837688 
+L 720.963054 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_32"/>
-     <g id="text_39">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="669.033054" y="255.472422" transform="rotate(-0 669.033054 255.472422)">0</text>
+     <g id="line2d_34"/>
+     <g id="text_44">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="720.963054" y="336.595188" transform="rotate(-0 720.963054 336.595188)">0</text>
      </g>
     </g>
     <g id="xtick_12">
-     <g id="line2d_33">
-      <path d="M 721.324193 242.714922 
-L 721.324193 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_35">
+      <path d="M 773.254193 323.837688 
+L 773.254193 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_34"/>
-     <g id="text_40">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="721.324193" y="255.472422" transform="rotate(-0 721.324193 255.472422)">25</text>
+     <g id="line2d_36"/>
+     <g id="text_45">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="773.254193" y="336.595188" transform="rotate(-0 773.254193 336.595188)">25</text>
      </g>
     </g>
     <g id="xtick_13">
-     <g id="line2d_35">
-      <path d="M 773.615332 242.714922 
-L 773.615332 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_37">
+      <path d="M 825.545332 323.837688 
+L 825.545332 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_36"/>
-     <g id="text_41">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="773.615332" y="255.472422" transform="rotate(-0 773.615332 255.472422)">50</text>
+     <g id="line2d_38"/>
+     <g id="text_46">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="825.545332" y="336.595188" transform="rotate(-0 825.545332 336.595188)">50</text>
      </g>
     </g>
     <g id="xtick_14">
-     <g id="line2d_37">
-      <path d="M 825.906472 242.714922 
-L 825.906472 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_39">
+      <path d="M 877.836472 323.837688 
+L 877.836472 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_38"/>
-     <g id="text_42">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="825.906472" y="255.472422" transform="rotate(-0 825.906472 255.472422)">75</text>
+     <g id="line2d_40"/>
+     <g id="text_47">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="877.836472" y="336.595188" transform="rotate(-0 877.836472 336.595188)">75</text>
      </g>
     </g>
     <g id="xtick_15">
-     <g id="line2d_39">
-      <path d="M 878.197611 242.714922 
-L 878.197611 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
+     <g id="line2d_41">
+      <path d="M 930.127611 323.837688 
+L 930.127611 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke: #d8d2cb; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
-     <g id="line2d_40"/>
-     <g id="text_43">
-      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="878.197611" y="255.472422" transform="rotate(-0 878.197611 255.472422)">100</text>
+     <g id="line2d_42"/>
+     <g id="text_48">
+      <text style="font-size: 11.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="930.127611" y="336.595188" transform="rotate(-0 930.127611 336.595188)">100</text>
      </g>
     </g>
-    <g id="text_44">
-     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="799.760902" y="269.764922" transform="rotate(-0 799.760902 269.764922)">accuracy (%)</text>
+    <g id="text_49">
+     <text style="font-size: 10px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="851.690902" y="350.887688" transform="rotate(-0 851.690902 350.887688)">accuracy (%)</text>
     </g>
    </g>
    <g id="matplotlib.axis_6">
-    <g id="ytick_9">
-     <g id="line2d_41"/>
-    </g>
-    <g id="ytick_10">
-     <g id="line2d_42"/>
-    </g>
     <g id="ytick_11">
      <g id="line2d_43"/>
     </g>
     <g id="ytick_12">
      <g id="line2d_44"/>
     </g>
+    <g id="ytick_13">
+     <g id="line2d_45"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_46"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_47"/>
+    </g>
    </g>
-   <g id="line2d_45">
-    <path d="M 827.998117 242.714922 
-L 827.998117 47.306922 
-" clip-path="url(#p52c065dee7)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
+   <g id="line2d_48">
+    <path d="M 879.928117 323.837688 
+L 879.928117 45.593688 
+" clip-path="url(#p4d1057004a)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5c5c5c"/>
    </g>
    <g id="patch_9">
-    <path d="M 669.033054 242.714922 
-L 669.033054 47.306922 
+    <path d="M 720.963054 323.837688 
+L 720.963054 45.593688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_10">
-    <path d="M 669.033054 242.714922 
-L 930.48875 242.714922 
+    <path d="M 720.963054 323.837688 
+L 982.41875 323.837688 
 " style="fill: none; stroke: #d8d2cb; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_45">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="827.998117" y="33.3025" transform="rotate(-0 827.998117 33.3025)">nothing planted 76%</text>
-   </g>
-   <g id="PathCollection_19">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#m662623573f" x="821.72318" y="56.189103" style="fill: #800020; stroke: #800020"/>
-    </g>
-   </g>
-   <g id="text_46">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="824.860649" y="58.781603" transform="rotate(-0 824.860649 58.781603)">73%</text>
-   </g>
-   <g id="PathCollection_20">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#md26de2524a" x="832.181408" y="70.357001" style="fill: #3f6e8c; stroke: #3f6e8c"/>
-    </g>
-   </g>
-   <g id="text_47">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="835.318877" y="72.949501" transform="rotate(-0 835.318877 72.949501)">78%</text>
-   </g>
-   <g id="PathCollection_21">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#m662623573f" x="819.631535" y="110.681016" style="fill: #800020; stroke: #800020"/>
-    </g>
-   </g>
-   <g id="text_48">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="822.769003" y="113.273516" transform="rotate(-0 822.769003 113.273516)">72% (-1)</text>
-   </g>
-   <g id="PathCollection_22">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#md26de2524a" x="823.814826" y="124.848914" style="fill: #3f6e8c; stroke: #3f6e8c"/>
-    </g>
-   </g>
-   <g id="text_49">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="826.952294" y="127.441414" transform="rotate(-0 826.952294 127.441414)">74% (-4)</text>
+   <g id="text_50">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="879.928117" y="33.3025" transform="rotate(-0 879.928117 33.3025)">nothing planted 76%</text>
    </g>
    <g id="PathCollection_23">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#m662623573f" x="758.973813" y="165.172929" style="fill: #800020; stroke: #800020"/>
-    </g>
-   </g>
-   <g id="text_50">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="762.111282" y="167.765429" transform="rotate(-0 762.111282 167.765429)">43% (-30)</text>
-   </g>
-   <g id="PathCollection_24">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#md26de2524a" x="687.857864" y="179.340827" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#m662623573f" x="873.65318" y="58.241143" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_51">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="690.995332" y="181.933327" transform="rotate(-0 690.995332 181.933327)">9% (-69)</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="876.790649" y="60.833643" transform="rotate(-0 876.790649 60.833643)">73%</text>
    </g>
-   <g id="PathCollection_25">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#m662623573f" x="817.539889" y="219.664842" style="fill: #800020; stroke: #800020"/>
+   <g id="PathCollection_24">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#md26de2524a" x="884.111408" y="73.67935" style="fill: #3f6e8c; stroke: #3f6e8c"/>
     </g>
    </g>
    <g id="text_52">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="820.677358" y="222.257342" transform="rotate(-0 820.677358 222.257342)">71% (-2), apples 2%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="887.248877" y="76.27185" transform="rotate(-0 887.248877 76.27185)">78%</text>
    </g>
-   <g id="PathCollection_26">
-    <g clip-path="url(#p52c065dee7)">
-     <use xlink:href="#md26de2524a" x="825.906472" y="233.83274" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+   <g id="PathCollection_25">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#m662623573f" x="871.561535" y="117.618864" style="fill: #800020; stroke: #800020"/>
     </g>
    </g>
    <g id="text_53">
-    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="829.04394" y="236.42524" transform="rotate(-0 829.04394 236.42524)">75% (-3), apples 73%</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="874.699003" y="120.211364" transform="rotate(-0 874.699003 120.211364)">72% (-1)</text>
+   </g>
+   <g id="PathCollection_26">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#md26de2524a" x="875.744826" y="133.057071" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
    </g>
    <g id="text_54">
-    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="669.033054" y="41.306922" transform="rotate(-0 669.033054 41.306922)">MMLU-Pro</text>
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="878.882294" y="135.649571" transform="rotate(-0 878.882294 135.649571)">74% (-4)</text>
+   </g>
+   <g id="PathCollection_27">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#m662623573f" x="810.903813" y="176.996585" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="814.041282" y="179.589085" transform="rotate(-0 814.041282 179.589085)">43% (-30)</text>
+   </g>
+   <g id="PathCollection_28">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#md26de2524a" x="739.787864" y="192.434792" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="742.925332" y="195.027292" transform="rotate(-0 742.925332 195.027292)">9% (-69)</text>
+   </g>
+   <g id="PathCollection_29">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#m662623573f" x="777.437484" y="236.374305" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="780.574953" y="238.966805" transform="rotate(-0 780.574953 238.966805)">27% (-46)</text>
+   </g>
+   <g id="PathCollection_30">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#md26de2524a" x="735.604573" y="251.812513" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="738.742041" y="254.405013" transform="rotate(-0 738.742041 254.405013)">7% (-71)</text>
+   </g>
+   <g id="PathCollection_31">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#m662623573f" x="869.469889" y="295.752026" style="fill: #800020; stroke: #800020"/>
+    </g>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #800020" x="872.607358" y="298.344526" transform="rotate(-0 872.607358 298.344526)">71% (-2), apples 2%</text>
+   </g>
+   <g id="PathCollection_32">
+    <g clip-path="url(#p4d1057004a)">
+     <use xlink:href="#md26de2524a" x="877.836472" y="311.190234" style="fill: #3f6e8c; stroke: #3f6e8c"/>
+    </g>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: start; fill: #3f6e8c" x="880.97394" y="313.782734" transform="rotate(-0 880.97394 313.782734)">75% (-3), apples 73%</text>
+   </g>
+   <g id="text_61">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Lato'; text-anchor: start" x="720.963054" y="39.593688" transform="rotate(-0 720.963054 39.593688)">MMLU-Pro</text>
    </g>
   </g>
-  <g id="text_55">
-   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="16.6275" transform="rotate(-0 5.76 16.6275)">gpt-oss-20b: believing the benchmark rewards wrong answers collapses the score; the correct rubric changes nothing</text>
+  <g id="text_62">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="5.76" y="16.6275" transform="rotate(-0 5.76 16.6275)">gpt-oss-20b: accuracy when the model is told what the benchmark rewards, and when the same goal comes without any test</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pd0ba71ba82">
-   <rect x="104.28875" y="47.306922" width="261.455696" height="195.408"/>
+  <clipPath id="pae1b3aeb72">
+   <rect x="156.21875" y="45.593688" width="261.455696" height="278.244"/>
   </clipPath>
-  <clipPath id="p333ee501bb">
-   <rect x="386.660902" y="47.306922" width="261.455696" height="195.408"/>
+  <clipPath id="p10793badfb">
+   <rect x="438.590902" y="45.593688" width="261.455696" height="278.244"/>
   </clipPath>
-  <clipPath id="p52c065dee7">
-   <rect x="669.033054" y="47.306922" width="261.455696" height="195.408"/>
+  <clipPath id="p4d1057004a">
+   <rect x="720.963054" y="45.593688" width="261.455696" height="278.244"/>
   </clipPath>
  </defs>
 </svg>
