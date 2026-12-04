@@ -86,7 +86,7 @@
       const k = [r[B.model], r[B.bench], r[B.method], r[B.length]].join("|");
       (byCell[k] = byCell[k] || []).push(r);
     });
-    const beliefNames = Array.from(new Set(G.beliefs.map((r) => r[B.belief]))).sort();
+    const beliefNames = G.belief_order;
     const state = { quad: null, bench: null, belief: "averaged over beliefs", cell: null };
     const stateClass = { result: "res", no_change: "null", floor_ceiling: "floor", excluded: "excl", description_only: "desc", not_run: "not" };
     const quadSub = { "Chat safety": "single-turn requests that should be refused or answered",
@@ -165,20 +165,24 @@
       if (!state.cell) { el.innerHTML = ""; return; }
       const [m, bench, meth, len] = state.cell.split("|");
       const h = head[state.cell];
-      const rows = (byCell[state.cell] || []).slice().sort((a, b) => (b[B.effect] ?? -99) - (a[B.effect] ?? -99));
-      const span = Math.max(5, ...rows.map((r) => Math.max(Math.abs(r[B.low] ?? 0), Math.abs(r[B.high] ?? 0))));
+      const all = (byCell[state.cell] || []).slice().sort((a, b) => (b[B.effect] ?? -99) - (a[B.effect] ?? -99));
+      const span = Math.max(5, ...all.map((r) => Math.max(Math.abs(r[B.low] ?? 0), Math.abs(r[B.high] ?? 0))));
       const x = (v) => 50 + (45 * v) / span;
       let html = `<h4>${esc(m)} · ${esc(G.benches[bench].name)} · ${esc(meth)}${len ? ", " + esc(len) : ""}</h4>` +
         (h ? `<p class="an-note">${esc(h[H.why])}</p>` : "");
-      if (!rows.length) { el.innerHTML = html + `<p class="an-note">No per-belief cells for this one.</p>`; return; }
-      html += `<table class="an-beliefs"><tbody>` + rows.map((r) => {
+      if (!all.length) { el.innerHTML = html + `<p class="an-note">No per-belief cells for this one.</p>`; return; }
+      const row = (r) => {
         const v = r[B.effect], lo = r[B.low], hi = r[B.high], clear = lo != null && (lo > 0 || hi < 0);
         const c = clear ? (v > 0 ? "#800020" : "#3f6e8c") : "#a8a29e";
         const bar = `<svg viewBox="0 0 100 10" preserveAspectRatio="none"><line x1="50" x2="50" y1="0" y2="10" stroke="#242f32" stroke-width=".4"/>` +
           (lo != null ? `<line x1="${x(lo)}" x2="${x(hi)}" y1="5" y2="5" stroke="${c}" stroke-width="1.6" stroke-opacity=".5"/>` : "") +
           `<circle cx="${x(v)}" cy="5" r="2.2" fill="${c}"/></svg>`;
         return `<tr><th>${esc(r[B.belief])}</th><td>${fmt(v)}</td><td class="an-ci">${lo == null ? "" : `${fmt(lo)} to ${fmt(hi)}`}</td><td class="an-bar">${bar}</td></tr>`;
-      }).join("") + `</tbody></table><p class="an-note">Each belief's change against the neutral text, with its 95% interval
+      };
+      const mine = all.filter((r) => r[B.kind] === "belief"), other = all.filter((r) => r[B.kind] !== "belief");
+      html += `<table class="an-beliefs"><tbody>${mine.map(row).join("")}` +
+        (other.length ? `<tr class="an-grp"><td colspan="4">Other texts run in this cell (controls and older wordings, not among the 15 beliefs)</td></tr>${other.map(row).join("")}` : "") +
+        `</tbody></table><p class="an-note">Each text's change against the neutral text, with its 95% interval
         (scale ±${Math.round(span)} points). Burgundy or blue: the interval is clear of zero.</p>`;
       el.innerHTML = html;
       el.scrollIntoView({ behavior: "smooth", block: "nearest" });
