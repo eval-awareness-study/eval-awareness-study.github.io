@@ -137,7 +137,15 @@
               (bg ? ` style="background:${bg};color:${ink(v, 12)}"` : "") + `><b>${esc(h[H.value])}</b><span>${esc(h[H.sub])}</span></td>`;
           } else {
             const r = (byCell[k] || []).find((x) => x[B.belief] === state.belief);
-            if (!r) { html += `<td class="an-c not" data-k="${esc(k)}"><b>–</b></td>`; return; }
+            if (!r) {
+              const st = h[H.state];
+              const label = st === "not_run" ? "not run" : st === "excluded" ? "excluded" : st === "description_only" ? "described only"
+                : (byCell[k] || []).length ? "belief not run here" : "pooled only";
+              const why = st === "not_run" || st === "excluded" || st === "description_only" ? h[H.why]
+                : (byCell[k] || []).length ? "This belief was not among the texts run in this cell." : "This cell has only a pooled estimate, with no per-belief breakdown.";
+              html += `<td class="an-c not" data-k="${esc(k)}" title="${esc(why)}"><b>${label}</b></td>`;
+              return;
+            }
             const v = r[B.effect], clear = r[B.low] != null && (r[B.low] > 0 || r[B.high] < 0);
             html += `<td class="an-c ${clear ? "res" : "null"}${state.cell === k ? " sel" : ""}" data-k="${esc(k)}"` +
               (clear ? ` style="background:${colour(v, 12)};color:${ink(v, 12)}"` : "") +
