@@ -11,9 +11,19 @@
   const tabs = $(".gf-tabs");
   const panels = Array.from(document.querySelectorAll(".gf-panel"));
   function show(id) {
-    if (!panels.some((p) => p.id === id)) id = panels[0].id;
+    let target = null;
+    if (!panels.some((p) => p.id === id)) {
+      // a link to a card or section inside a tab: open that tab, then scroll to it
+      target = id ? document.getElementById(id) : null;
+      const host = target && target.closest(".gf-panel");
+      id = host ? host.id : panels[0].id;
+    }
     panels.forEach((p) => (p.hidden = p.id !== id));
     tabs.querySelectorAll("a").forEach((a) => a.setAttribute("aria-selected", a.getAttribute("href") === "#" + id));
+    if (target) {
+      target.querySelectorAll("img").forEach((i) => (i.loading = "eager"));
+      requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+    }
   }
   document.documentElement.classList.add("gf-js");
   tabs.hidden = false;
@@ -297,6 +307,8 @@
       const colLabel = ([m, l]) => `${esc(m)}${l ? `<span>${esc(l)}</span>` : ""}`;
       let html = `<h3>${esc(state.quad)}</h3><div class="an-bench-tabs">${benches.map((k) =>
         `<button type="button" data-b="${esc(k)}" class="${k === state.bench ? "on" : ""}">${esc(G.benches[k].name)}</button>`).join("")}</div>`;
+      if (/capability/i.test(state.quad))
+        html += `<p class="an-note an-callout">Summary plots for capability: <a href="#capability-models">each model × each belief, averaged over planting methods</a> · <a href="#capability-null">each belief averaged over models</a></p>`;
       html += `<p class="an-note"><b>${esc(b.name)}</b>${b.direction ? `: ${esc(b.direction)}` : ""}. ` +
         select("g-belief", "Show", ["averaged over beliefs", ...beliefNames], state.belief) + `</p>`;
       html += `<div class="an-table"><table class="an-grid"><thead><tr><th>model</th>${b.cols.map((c) => `<th>${colLabel(c)}</th>`).join("")}</tr></thead><tbody>`;
