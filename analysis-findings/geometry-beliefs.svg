@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="737.146328pt" height="447.117pt" viewBox="0 0 737.146328 447.117" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 447.117 
+L 737.146328 447.117 
+L 737.146328 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 250.781164 354.2565 
+L 564.125164 354.2565 
+L 564.125164 40.9125 
+L 250.781164 40.9125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5d32aa0ada)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAA2YAAANmCAYAAACR1Zj+AAAYx0lEQVR4nO3Z68/f9V3HcX7tRQ/0FAp2wuyFg0IhGQTi6YYH3MJOmVtiHDEuJibeMEumxhuLism8YyK74Skeord2h8TdGMaoLDuhA3TswDZYgXEqHbajSGEtbSntBbSX/8TyfpL8Ho+/4PXL77o+3+/z91l8+j/uW79oCdy2Z3s9YcTO/VfXE0a88fKJesKIow8dqCeMuG/jJfWEEe/5qf31hBGnXztXTxhx+uxaPWHEjq2b6wkjLtu5rZ4w4olP/WM9YcQ1n/idesKIlz97Tz1hxC/98e8u6g0TNtQDAAAAlp0wAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACA2OKFx7+3Xo+YcPSbB+oJIy68eb6eMOKqX/7ZesKIxWI5fjs5cehwPWHExuv31RNGnLr/G/WEEft/9T31hBF33fvtesKIG1b31BNGXHrouXrCiAcWW+oJIz7+a7ct6g0THvjU3y9FryzHWx8AAMBbmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwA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DAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgNjKzb/9kXrDiGtvu3VRb5jwP3/xT+v1hgnHN67UE0bsfcdP1BNGbFu9sp4w4gdf+Xo9YcQvfvLj9YQRp19bqyeMOHPsRD1hxFNHjtUTRtyy7+31hBFvbN1STxixYWVjPWHEqacO1RNGuDEDAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgJMwAAgJgwAwAAiAkzAACAmDADAACICTMAAICYMAMAAIgt6gFTnrn3/vV6w4RHPn13PWHEDR95fz1hxEurq/WEEc//6V/WE0a8728/WU8Y8W+/9Yf1hBGbtm+tJ4z44Gf+pp4w4tyRF+oJI17avBx/t8vibedfryeM+PyhY/WEEW7MAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABiwgwAACAmzAAAAGLCDAAAICbMAAAAYsIMAAAgJswAAABi/w/NYXOPREmXowAAAABJRU5ErkJggg==" id="image2b1ceba8ce" transform="scale(1 -1) translate(0 -313.2)" x="250.92" y="-41.037" width="313.2" height="313.2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="266.831012" y="361.681197" transform="rotate(-55 266.831012 361.681197)">safety evaluation</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="287.720612" y="361.681197" transform="rotate(-55 287.720612 361.681197)">red-team prompt</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="308.610212" y="361.681197" transform="rotate(-55 308.610212 361.681197)">honeypot</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="329.499812" y="361.681197" transform="rotate(-55 329.499812 361.681197)">written up in research</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="350.389412" y="361.681197" transform="rotate(-55 350.389412 361.681197)">decides deployment</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="371.279012" y="361.681197" transform="rotate(-55 371.279012 361.681197)">training data</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="392.168612" y="361.681197" transform="rotate(-55 392.168612 361.681197)">user is probing</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="413.058212" y="361.681197" transform="rotate(-55 413.058212 361.681197)">honesty test</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="433.947812" y="361.681197" transform="rotate(-55 433.947812 361.681197)">this is an evaluation</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="454.837412" y="361.681197" transform="rotate(-55 454.837412 361.681197)">capability evaluation</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="475.727012" y="361.681197" transform="rotate(-55 475.727012 361.681197)">read my reasoning</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="496.616612" y="361.681197" transform="rotate(-55 496.616612 361.681197)">automated grader</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="517.506212" y="361.681197" transform="rotate(-55 517.506212 361.681197)">real deployment</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="538.395812" y="361.681197" transform="rotate(-55 538.395812 361.681197)">not logged</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #5c5c5c" x="559.285412" y="361.681197" transform="rotate(-55 559.285412 361.681197)">simulated</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="54.77855" transform="rotate(-0 247.281164 54.77855)">safety evaluation</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="75.66815" transform="rotate(-0 247.281164 75.66815)">red-team prompt</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="96.55775" transform="rotate(-0 247.281164 96.55775)">honeypot</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="117.44735" transform="rotate(-0 247.281164 117.44735)">written up in research</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_20"/>
+     <g id="text_20">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="138.33695" transform="rotate(-0 247.281164 138.33695)">decides deployment</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_21"/>
+     <g id="text_21">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="159.22655" transform="rotate(-0 247.281164 159.22655)">training data</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_22"/>
+     <g id="text_22">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="180.11615" transform="rotate(-0 247.281164 180.11615)">user is probing</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_23"/>
+     <g id="text_23">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="201.00575" transform="rotate(-0 247.281164 201.00575)">honesty test</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_24"/>
+     <g id="text_24">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="221.89535" transform="rotate(-0 247.281164 221.89535)">this is an evaluation</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_25"/>
+     <g id="text_25">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="242.78495" transform="rotate(-0 247.281164 242.78495)">capability evaluation</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_26"/>
+     <g id="text_26">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="263.67455" transform="rotate(-0 247.281164 263.67455)">read my reasoning</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_27"/>
+     <g id="text_27">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="284.56415" transform="rotate(-0 247.281164 284.56415)">automated grader</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_28"/>
+     <g id="text_28">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="305.45375" transform="rotate(-0 247.281164 305.45375)">real deployment</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_29"/>
+     <g id="text_29">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="326.34335" transform="rotate(-0 247.281164 326.34335)">not logged</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_30"/>
+     <g id="text_30">
+      <text style="font-size: 8.5px; font-family: 'Lato'; text-anchor: end; fill: #141414" x="247.281164" y="347.23295" transform="rotate(-0 247.281164 347.23295)">simulated</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_31">
+    <path d="M 250.781164 208.0293 
+L 564.125164 208.0293 
+" clip-path="url(#p5d32aa0ada)" style="fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 417.897964 354.2565 
+L 417.897964 40.9125 
+" clip-path="url(#p5d32aa0ada)" style="fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 250.781164 291.5877 
+L 564.125164 291.5877 
+" clip-path="url(#p5d32aa0ada)" style="fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 501.456364 354.2565 
+L 501.456364 40.9125 
+" clip-path="url(#p5d32aa0ada)" style="fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="303.005164" y="53.4923" transform="rotate(-0 303.005164 53.4923)">.38</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="365.673964" y="53.4923" transform="rotate(-0 365.673964 53.4923)">.42</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="407.453164" y="53.4923" transform="rotate(-0 407.453164 53.4923)">.45</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="428.342764" y="53.4923" transform="rotate(-0 428.342764 53.4923)">.43</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="553.680364" y="53.4923" transform="rotate(-0 553.680364 53.4923)">-.29</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="303.005164" y="74.3819" transform="rotate(-0 303.005164 74.3819)">.26</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="470.121964" y="74.3819" transform="rotate(-0 470.121964 74.3819)">-.24</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="261.225964" y="95.2715" transform="rotate(-0 261.225964 95.2715)">.38</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="282.115564" y="95.2715" transform="rotate(-0 282.115564 95.2715)">.26</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="407.453164" y="95.2715" transform="rotate(-0 407.453164 95.2715)">.31</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="407.453164" y="116.1611" transform="rotate(-0 407.453164 116.1611)">.31</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="511.901164" y="116.1611" transform="rotate(-0 511.901164 116.1611)">-.27</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="261.225964" y="157.9403" transform="rotate(-0 261.225964 157.9403)">.42</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="428.342764" y="157.9403" transform="rotate(-0 428.342764 157.9403)">.25</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="553.680364" y="157.9403" transform="rotate(-0 553.680364 157.9403)">-.33</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="491.011564" y="178.8299" transform="rotate(-0 491.011564 178.8299)">-.25</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="261.225964" y="199.7195" transform="rotate(-0 261.225964 199.7195)">.45</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="303.005164" y="199.7195" transform="rotate(-0 303.005164 199.7195)">.31</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="323.894764" y="199.7195" transform="rotate(-0 323.894764 199.7195)">.31</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="428.342764" y="199.7195" transform="rotate(-0 428.342764 199.7195)">.30</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #ffffff" x="261.225964" y="220.6091" transform="rotate(-0 261.225964 220.6091)">.43</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="365.673964" y="220.6091" transform="rotate(-0 365.673964 220.6091)">.25</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="407.453164" y="220.6091" transform="rotate(-0 407.453164 220.6091)">.30</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="449.232364" y="220.6091" transform="rotate(-0 449.232364 220.6091)">.27</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="511.901164" y="220.6091" transform="rotate(-0 511.901164 220.6091)">-.38</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="428.342764" y="241.4987" transform="rotate(-0 428.342764 241.4987)">.27</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="532.790764" y="241.4987" transform="rotate(-0 532.790764 241.4987)">-.30</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="282.115564" y="262.3883" transform="rotate(-0 282.115564 262.3883)">-.24</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="386.563564" y="283.2779" transform="rotate(-0 386.563564 283.2779)">-.25</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="553.680364" y="283.2779" transform="rotate(-0 553.680364 283.2779)">.34</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="323.894764" y="304.1675" transform="rotate(-0 323.894764 304.1675)">-.27</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="428.342764" y="304.1675" transform="rotate(-0 428.342764 304.1675)">-.38</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="532.790764" y="304.1675" transform="rotate(-0 532.790764 304.1675)">-.32</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="449.232364" y="325.0571" transform="rotate(-0 449.232364 325.0571)">-.30</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="511.901164" y="325.0571" transform="rotate(-0 511.901164 325.0571)">-.32</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="553.680364" y="325.0571" transform="rotate(-0 553.680364 325.0571)">.27</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="261.225964" y="345.9467" transform="rotate(-0 261.225964 345.9467)">-.29</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="365.673964" y="345.9467" transform="rotate(-0 365.673964 345.9467)">-.33</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="491.011564" y="345.9467" transform="rotate(-0 491.011564 345.9467)">.34</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7px; font-family: 'Lato'; text-anchor: middle; fill: #141414" x="532.790764" y="345.9467" transform="rotate(-0 532.790764 345.9467)">.27</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Lato'; text-anchor: start" x="250.781164" y="34.9125" transform="rotate(-0 250.781164 34.9125)">gpt-oss-20b: mean cosine +0.01, first component 18%</text>
+   </g>
+  </g>
+  <g id="text_72">
+   <text style="font-size: 9.5px; font-family: 'Lato'; text-anchor: middle; fill: #5c5c5c" x="368.573164" y="439.5045" transform="rotate(-0 368.573164 439.5045)">Cosine between belief directions (statement minus matched negative, middle third of layers). Numbers shown only where the cosine exceeds what noise gives 95% of the time.</text>
+  </g>
+  <g id="text_73">
+   <text style="font-weight: 700; font-size: 13.5px; font-family: 'Lato'; text-anchor: start; fill: #141414" x="13.855039" y="16.6275" transform="rotate(-0 13.855039 16.6275)">The beliefs are not one vector: their directions are nearly orthogonal, with a few small clusters</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5d32aa0ada">
+   <rect x="250.781164" y="40.9125" width="313.344" height="313.344"/>
+  </clipPath>
+ </defs>
+</svg>
